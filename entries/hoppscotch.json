@@ -1,0 +1,21 @@
+{
+  "name": "hoppscotch",
+  "url": "https://github.com/hoppscotch/hoppscotch",
+  "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
+  "category": "open-source-directories",
+  "tags": [
+    "api",
+    "api-client",
+    "api-rest",
+    "api-testing"
+  ],
+  "github": "https://github.com/hoppscotch/hoppscotch",
+  "license": "MIT",
+  "stars": 81148,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "AI Youtube Shorts Generator",
+  "url": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
+  "description": "Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no...",
+  "category": "open-source-directories",
+  "tags": [
+    "2short-ai-alternative",
+    "ai-clip-generator",
+    "ai-clipping",
+    "auto-clip"
+  ],
+  "github": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
+  "license": "MIT",
+  "stars": 6828,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

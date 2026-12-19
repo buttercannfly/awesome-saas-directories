@@ -1,0 +1,21 @@
+{
+  "name": "meetily",
+  "url": "https://github.com/Zackriya-Solutions/meetily",
+  "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter...",
+  "category": "open-source-directories",
+  "tags": [
+    "ai",
+    "ai-meeting-assistant",
+    "llm",
+    "local-ai"
+  ],
+  "github": "https://github.com/Zackriya-Solutions/meetily",
+  "license": "MIT",
+  "stars": 33571,
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

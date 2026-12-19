@@ -1,0 +1,15 @@
+{
+  "name": "Capterra",
+  "url": "https://www.capterra.com",
+  "description": "B2B software discovery and comparison directory covering SaaS categories with buyer reviews.",
+  "category": "saas-review-platforms",
+  "tags": [
+    "reviews",
+    "comparison",
+    "b2b"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

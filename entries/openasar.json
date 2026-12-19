@@ -1,0 +1,15 @@
+{
+  "name": "OpenAsar",
+  "url": "https://github.com/GooseMod/OpenAsar",
+  "description": "Open-source alternative of Discord desktop's app.asar",
+  "category": "open-source-directories",
+  "github": "https://github.com/GooseMod/OpenAsar",
+  "license": "AGPL-3.0",
+  "stars": 3035,
+  "language": "JavaScript",
+  "pushed_at": "2026-07-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

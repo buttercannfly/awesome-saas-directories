@@ -1,0 +1,15 @@
+{
+  "name": "SaaSHub",
+  "url": "https://www.saashub.com",
+  "description": "Independent software marketplace and alternative finder indexing thousands of SaaS tools and startups.",
+  "category": "open-source-directories",
+  "tags": [
+    "alternatives",
+    "saas",
+    "directory"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

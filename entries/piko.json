@@ -1,0 +1,21 @@
+{
+  "name": "piko",
+  "url": "https://github.com/andydunstall/piko",
+  "description": "An open-source alternative to Ngrok, designed to serve production traffic and be simple to host (particularly on Kubernetes)",
+  "category": "open-source-directories",
+  "tags": [
+    "golang",
+    "http",
+    "http-proxy",
+    "reverse-proxy"
+  ],
+  "github": "https://github.com/andydunstall/piko",
+  "license": "MIT",
+  "stars": 2207,
+  "language": "Go",
+  "pushed_at": "2026-11-09",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

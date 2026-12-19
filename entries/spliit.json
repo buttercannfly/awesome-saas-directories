@@ -1,0 +1,21 @@
+{
+  "name": "spliit",
+  "url": "https://github.com/spliit-app/spliit",
+  "description": "Free and Open Source Alternative to Splitwise. Share expenses with your friends and family.",
+  "category": "open-source-directories",
+  "tags": [
+    "nextjs",
+    "react",
+    "shadcn-ui",
+    "splitwise"
+  ],
+  "github": "https://github.com/spliit-app/spliit",
+  "license": "MIT",
+  "stars": 3147,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

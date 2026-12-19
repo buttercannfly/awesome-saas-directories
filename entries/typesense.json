@@ -1,0 +1,21 @@
+{
+  "name": "typesense",
+  "url": "https://github.com/typesense/typesense",
+  "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
+  "category": "open-source-directories",
+  "tags": [
+    "algolia",
+    "datastore",
+    "elasticsearch",
+    "enterprise-search"
+  ],
+  "github": "https://github.com/typesense/typesense",
+  "license": "GPL-3.0",
+  "stars": 27261,
+  "language": "C++",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

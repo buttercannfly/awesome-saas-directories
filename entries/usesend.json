@@ -1,0 +1,21 @@
+{
+  "name": "useSend",
+  "url": "https://github.com/usesend/useSend",
+  "description": "Open source alternative to Resend, Sendgrid, Postmark etc.",
+  "category": "open-source-directories",
+  "tags": [
+    "email",
+    "hacktoberfest",
+    "postmark",
+    "resend"
+  ],
+  "github": "https://github.com/usesend/useSend",
+  "license": "AGPL-3.0",
+  "stars": 4898,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

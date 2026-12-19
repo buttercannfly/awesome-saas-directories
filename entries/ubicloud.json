@@ -1,0 +1,21 @@
+{
+  "name": "ubicloud",
+  "url": "https://github.com/ubicloud/ubicloud",
+  "description": "Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services.",
+  "category": "open-source-directories",
+  "tags": [
+    "bare-metal",
+    "cloud",
+    "github-actions",
+    "hosting"
+  ],
+  "github": "https://github.com/ubicloud/ubicloud",
+  "license": "AGPL-3.0",
+  "stars": 12472,
+  "language": "Ruby",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

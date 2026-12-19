@@ -1,0 +1,15 @@
+{
+  "name": "DevHunt",
+  "url": "https://devhunt.org",
+  "description": "Open-source weekly launchpad built specifically for developer tools, APIs, and technical SaaS products.",
+  "category": "launch-platforms",
+  "tags": [
+    "devtools",
+    "launch",
+    "open-source"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

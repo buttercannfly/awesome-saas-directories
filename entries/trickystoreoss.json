@@ -1,0 +1,15 @@
+{
+  "name": "TrickyStoreOSS",
+  "url": "https://github.com/beakthoven/TrickyStoreOSS",
+  "description": "Open source alternative to proprietary Tricky Store module",
+  "category": "open-source-directories",
+  "github": "https://github.com/beakthoven/TrickyStoreOSS",
+  "license": "GPL-3.0",
+  "stars": 1639,
+  "language": "Kotlin",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

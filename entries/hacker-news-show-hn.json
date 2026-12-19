@@ -1,0 +1,15 @@
+{
+  "name": "Hacker News (Show HN)",
+  "url": "https://news.ycombinator.com/show",
+  "description": "Community feed where developers share new software, open-source tools, and indie products for technical feedback.",
+  "category": "indie-maker-communities",
+  "tags": [
+    "community",
+    "launch",
+    "developers"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

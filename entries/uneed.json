@@ -1,0 +1,15 @@
+{
+  "name": "Uneed",
+  "url": "https://www.uneed.best",
+  "description": "Curated daily launch directory for web apps, AI products, and indie maker tools with queue scheduling.",
+  "category": "launch-platforms",
+  "tags": [
+    "launch",
+    "directory",
+    "indie"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

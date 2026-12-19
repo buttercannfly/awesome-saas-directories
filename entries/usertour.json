@@ -1,0 +1,20 @@
+{
+  "name": "usertour",
+  "url": "https://github.com/usertour/usertour",
+  "description": "Usertour is an open-source user onboarding platform. It allows you to create in-app product tours, checklists, and surveys in minutes—effortlessly and with full control.The open-source alternative to Userflow and Appcues",
+  "category": "open-source-directories",
+  "tags": [
+    "announcements",
+    "appcues",
+    "chameleon",
+    "checklist"
+  ],
+  "github": "https://github.com/usertour/usertour",
+  "stars": 2348,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

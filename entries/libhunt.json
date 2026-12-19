@@ -1,0 +1,15 @@
+{
+  "name": "LibHunt",
+  "url": "https://www.libhunt.com",
+  "description": "Automated open-source library and software alternative tracker grouped by language and ecosystem.",
+  "category": "open-source-directories",
+  "tags": [
+    "open-source",
+    "alternatives",
+    "github"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

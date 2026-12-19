@@ -1,0 +1,21 @@
+{
+  "name": "apitable",
+  "url": "https://github.com/apitable/apitable",
+  "description": "APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives.",
+  "category": "open-source-directories",
+  "tags": [
+    "admin-dashboard",
+    "airtable",
+    "airtable-alternative",
+    "api"
+  ],
+  "github": "https://github.com/apitable/apitable",
+  "license": "AGPL-3.0",
+  "stars": 15692,
+  "language": "TypeScript",
+  "pushed_at": "2026-09-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

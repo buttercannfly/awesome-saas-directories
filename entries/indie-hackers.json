@@ -1,0 +1,15 @@
+{
+  "name": "Indie Hackers",
+  "url": "https://www.indiehackers.com/products",
+  "description": "Founder community and product database where bootstrapped makers share revenue updates and launches.",
+  "category": "indie-maker-communities",
+  "tags": [
+    "indie",
+    "community",
+    "bootstrapped"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

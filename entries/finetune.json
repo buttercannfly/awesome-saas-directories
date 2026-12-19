@@ -1,0 +1,21 @@
+{
+  "name": "FineTune",
+  "url": "https://github.com/ronitsingh10/FineTune",
+  "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.",
+  "category": "open-source-directories",
+  "tags": [
+    "audio",
+    "audio-control",
+    "audio-utility",
+    "autoeq"
+  ],
+  "github": "https://github.com/ronitsingh10/FineTune",
+  "license": "GPL-3.0",
+  "stars": 10524,
+  "language": "Swift",
+  "pushed_at": "2026-07-09",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

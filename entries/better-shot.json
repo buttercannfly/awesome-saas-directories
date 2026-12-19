@@ -1,0 +1,20 @@
+{
+  "name": "Better Shot",
+  "url": "https://github.com/KartikLabhshetwar/better-shot",
+  "description": "Screenshot, screen recording, and video editor for macOS. Native SwiftUI app with capture deck, 75+ customizable shortcuts, URL scheme automation, and self-hosted cloud sharing. Open-source alternative to CleanShot X...",
+  "category": "open-source-directories",
+  "tags": [
+    "annotation-tool",
+    "automation",
+    "capture-tool",
+    "cleanshot-alternative"
+  ],
+  "github": "https://github.com/KartikLabhshetwar/better-shot",
+  "stars": 2497,
+  "language": "Swift",
+  "pushed_at": "2026-10-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

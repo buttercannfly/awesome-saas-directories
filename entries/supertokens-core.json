@@ -1,0 +1,20 @@
+{
+  "name": "Supertokens Core",
+  "url": "https://github.com/supertokens/supertokens-core",
+  "description": "Open source alternative to Auth0 / Firebase Auth / AWS Cognito",
+  "category": "open-source-directories",
+  "tags": [
+    "auth0",
+    "authentication",
+    "aws-cognito",
+    "email-password"
+  ],
+  "github": "https://github.com/supertokens/supertokens-core",
+  "stars": 15339,
+  "language": "Java",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

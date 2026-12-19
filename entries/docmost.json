@@ -1,0 +1,21 @@
+{
+  "name": "docmost",
+  "url": "https://github.com/docmost/docmost",
+  "description": "Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.",
+  "category": "open-source-directories",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "collaborative",
+    "confluence"
+  ],
+  "github": "https://github.com/docmost/docmost",
+  "license": "AGPL-3.0",
+  "stars": 22687,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

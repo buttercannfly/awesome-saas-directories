@@ -1,0 +1,15 @@
+{
+  "name": "devika",
+  "url": "https://github.com/stitionai/devika",
+  "description": "Devika is the first open-source implementation of an Agentic Software Engineer. Initially started as an open-source alternative to Devin.",
+  "category": "open-source-directories",
+  "github": "https://github.com/stitionai/devika",
+  "license": "MIT",
+  "stars": 19540,
+  "language": "Python",
+  "pushed_at": "2025-09-25",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Graphic Walker",
+  "url": "https://github.com/Kanaries/graphic-walker",
+  "description": "An open source alternative to Tableau. Embeddable visual analytic",
+  "category": "open-source-directories",
+  "tags": [
+    "bi",
+    "data",
+    "data-analysis",
+    "data-mining"
+  ],
+  "github": "https://github.com/Kanaries/graphic-walker",
+  "license": "Apache-2.0",
+  "stars": 3520,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

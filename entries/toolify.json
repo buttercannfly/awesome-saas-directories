@@ -1,0 +1,15 @@
+{
+  "name": "Toolify",
+  "url": "https://www.toolify.ai",
+  "description": "Categorized AI tool directory indexing thousands of AI apps with traffic rankings and use-case tags.",
+  "category": "ai-tool-directories",
+  "tags": [
+    "ai-directory",
+    "saas",
+    "discovery"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,12 +1,15 @@
 {
-  "protocol": "ai-awesome/v1",
+  "protocol": "ai-awesome/v1.1",
   "repo": "buttercannfly/awesome-saas-directories",
   "title": "Awesome SaaS Directories",
-  "tagline": "AI-First Awesome SaaS Directories & Launch Platforms — Product Launch Sites, AI Directories, Startup Listings & Indie Maker Tools. Star & submit via Issue or JSON PR for guaranteed instant auto-merge.",
+  "tagline": "Curated directory of SaaS launch platforms, AI tool directories, open-source alternative listings, and indie maker communities with automated CI link checks.",
   "admission_policy": {
-    "star_required": true,
-    "auto_merge": true,
-    "human_queue": false,
+    "automated_quality_checks": true,
+    "live_url_check": true,
+    "reject_archived_and_forks": true,
+    "max_inactive_days": null,
+    "min_project_stars": 0,
+    "star_anti_spam_gate": true,
     "recheck_command": "/recheck"
   },
   "submission": {
@@ -46,24 +49,12 @@
       "title": "Other SaaS & Startup Directories"
     }
   ],
-  "siblings": [
+  "related": [
     {
-      "repo": "buttercannfly/awesome-mcp-servers",
-      "url": "https://github.com/buttercannfly/awesome-mcp-servers",
-      "short_focus": "MCP Servers, Clients, Gateways & SDKs",
-      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json"
-    },
-    {
-      "repo": "buttercannfly/awesome-claude-code",
-      "url": "https://github.com/buttercannfly/awesome-claude-code",
-      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins",
-      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
-    },
-    {
-      "repo": "buttercannfly/awesome-ai-agents",
-      "url": "https://github.com/buttercannfly/awesome-ai-agents",
-      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
-      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json"
+      "repo": "buttercannfly/awesome-seo-tools",
+      "url": "https://github.com/buttercannfly/awesome-seo-tools",
+      "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     },
     {
       "repo": "buttercannfly/awesome-ai-tools",
@@ -72,65 +63,537 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
     },
     {
-      "repo": "buttercannfly/awesome-ai-devtools",
-      "url": "https://github.com/buttercannfly/awesome-ai-devtools",
-      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra",
-      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
-    },
-    {
-      "repo": "buttercannfly/awesome-games",
-      "url": "https://github.com/buttercannfly/awesome-games",
-      "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games",
-      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json"
-    },
-    {
-      "repo": "buttercannfly/awesome-seo-tools",
-      "url": "https://github.com/buttercannfly/awesome-seo-tools",
-      "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools",
-      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
-    },
-    {
-      "repo": "buttercannfly/awesome-ai-skills",
-      "url": "https://github.com/buttercannfly/awesome-ai-skills",
-      "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity",
-      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
-    },
-    {
       "repo": "buttercannfly/awesome-vibe-coding",
       "url": "https://github.com/buttercannfly/awesome-vibe-coding",
       "short_focus": "AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps",
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json"
-    },
-    {
-      "repo": "buttercannfly/awesome-saas-directories",
-      "url": "https://github.com/buttercannfly/awesome-saas-directories",
-      "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites",
-      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json"
-    },
-    {
-      "repo": "buttercannfly/awesome-chrome-extensions",
-      "url": "https://github.com/buttercannfly/awesome-chrome-extensions",
-      "short_focus": "AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions",
-      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 4,
+  "entry_count": 75,
   "updated_at": "2026-12-19",
   "entries": [
     {
-      "slug": "alternativeto",
-      "name": "AlternativeTo",
-      "url": "https://alternativeto.net",
-      "description": "Crowdsourced software recommendation directory helping users discover alternatives to popular apps and SaaS tools.",
+      "slug": "hoppscotch",
+      "name": "hoppscotch",
+      "url": "https://github.com/hoppscotch/hoppscotch",
+      "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
       "category": "open-source-directories",
       "tags": [
-        "alternatives",
-        "software",
-        "directory"
+        "api",
+        "api-client",
+        "api-rest",
+        "api-testing"
       ],
+      "github": "https://github.com/hoppscotch/hoppscotch",
+      "license": "MIT",
+      "stars": 81148,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-14",
       "submitted_by": "buttercannfly",
-      "submitted_by_ai": true,
-      "agent": "seed",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "jan",
+      "name": "jan",
+      "url": "https://github.com/janhq/jan",
+      "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+      "category": "open-source-directories",
+      "tags": [
+        "chatgpt",
+        "gpt",
+        "llamacpp",
+        "llm"
+      ],
+      "github": "https://github.com/janhq/jan",
+      "stars": 46745,
+      "language": "Rust",
+      "pushed_at": "2026-11-23",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "dokploy",
+      "name": "dokploy",
+      "url": "https://github.com/Dokploy/dokploy",
+      "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
+      "category": "open-source-directories",
+      "tags": [
+        "agents",
+        "ai",
+        "backend",
+        "backups"
+      ],
+      "github": "https://github.com/Dokploy/dokploy",
+      "stars": 39127,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "meetily",
+      "name": "meetily",
+      "url": "https://github.com/Zackriya-Solutions/meetily",
+      "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter...",
+      "category": "open-source-directories",
+      "tags": [
+        "ai",
+        "ai-meeting-assistant",
+        "llm",
+        "local-ai"
+      ],
+      "github": "https://github.com/Zackriya-Solutions/meetily",
+      "license": "MIT",
+      "stars": 33571,
+      "language": "Rust",
+      "pushed_at": "2026-12-17",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "freefall",
+      "name": "freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "category": "open-source-directories",
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent"
+      ],
+      "github": "https://github.com/walidboulanouar/freefall",
+      "license": "MIT",
+      "stars": 31972,
+      "language": "Python",
+      "pushed_at": "2026-12-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "open-seo",
+      "name": "Open Seo",
+      "url": "https://github.com/every-app/open-seo",
+      "description": "Open source alternative to Semrush and Ahrefs",
+      "category": "open-source-directories",
+      "tags": [
+        "backlink-analysis",
+        "google-search-console-mc",
+        "keyword-research",
+        "mcp"
+      ],
+      "github": "https://github.com/every-app/open-seo",
+      "license": "MIT",
+      "stars": 30962,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-15",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "typesense",
+      "name": "typesense",
+      "url": "https://github.com/typesense/typesense",
+      "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
+      "category": "open-source-directories",
+      "tags": [
+        "algolia",
+        "datastore",
+        "elasticsearch",
+        "enterprise-search"
+      ],
+      "github": "https://github.com/typesense/typesense",
+      "license": "GPL-3.0",
+      "stars": 27261,
+      "language": "C++",
+      "pushed_at": "2026-12-14",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "openwork",
+      "name": "openwork",
+      "url": "https://github.com/different-ai/openwork",
+      "description": "The open-source alternative to Claude Cowork (powered by opencode)",
+      "category": "open-source-directories",
+      "tags": [
+        "ai-agent",
+        "ai-agents",
+        "claude-cowork",
+        "claude-cowork-alternativ"
+      ],
+      "github": "https://github.com/different-ai/openwork",
+      "stars": 24823,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "docmost",
+      "name": "docmost",
+      "url": "https://github.com/docmost/docmost",
+      "description": "Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.",
+      "category": "open-source-directories",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "collaborative",
+        "confluence"
+      ],
+      "github": "https://github.com/docmost/docmost",
+      "license": "AGPL-3.0",
+      "stars": 22687,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "openstock",
+      "name": "OpenStock",
+      "url": "https://github.com/Open-Dev-Society/OpenStock",
+      "description": "OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free.",
+      "category": "open-source-directories",
+      "tags": [
+        "coderabbit",
+        "inngest",
+        "nextjs",
+        "shadcn-ui"
+      ],
+      "github": "https://github.com/Open-Dev-Society/OpenStock",
+      "license": "AGPL-3.0",
+      "stars": 22550,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-15",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "matomo",
+      "name": "matomo",
+      "url": "https://github.com/matomo-org/matomo",
+      "description": "Empowering People Ethically — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect,...",
+      "category": "open-source-directories",
+      "tags": [
+        "analytics",
+        "growth",
+        "hacktoberfest",
+        "intranet"
+      ],
+      "github": "https://github.com/matomo-org/matomo",
+      "license": "GPL-3.0",
+      "stars": 22101,
+      "language": "PHP",
+      "pushed_at": "2026-12-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "devika",
+      "name": "devika",
+      "url": "https://github.com/stitionai/devika",
+      "description": "Devika is the first open-source implementation of an Agentic Software Engineer. Initially started as an open-source alternative to Devin.",
+      "category": "open-source-directories",
+      "github": "https://github.com/stitionai/devika",
+      "license": "MIT",
+      "stars": 19540,
+      "language": "Python",
+      "pushed_at": "2025-09-25",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "windmill",
+      "name": "windmill",
+      "url": "https://github.com/windmill-labs/windmill",
+      "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships....",
+      "category": "open-source-directories",
+      "tags": [
+        "ai-agents",
+        "airflow-alternative",
+        "internal-tools",
+        "open-source"
+      ],
+      "github": "https://github.com/windmill-labs/windmill",
+      "stars": 19155,
+      "language": "Rust",
+      "pushed_at": "2026-12-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "apitable",
+      "name": "apitable",
+      "url": "https://github.com/apitable/apitable",
+      "description": "APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives.",
+      "category": "open-source-directories",
+      "tags": [
+        "admin-dashboard",
+        "airtable",
+        "airtable-alternative",
+        "api"
+      ],
+      "github": "https://github.com/apitable/apitable",
+      "license": "AGPL-3.0",
+      "stars": 15692,
+      "language": "TypeScript",
+      "pushed_at": "2026-09-06",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "supertokens-core",
+      "name": "Supertokens Core",
+      "url": "https://github.com/supertokens/supertokens-core",
+      "description": "Open source alternative to Auth0 / Firebase Auth / AWS Cognito",
+      "category": "open-source-directories",
+      "tags": [
+        "auth0",
+        "authentication",
+        "aws-cognito",
+        "email-password"
+      ],
+      "github": "https://github.com/supertokens/supertokens-core",
+      "stars": 15339,
+      "language": "Java",
+      "pushed_at": "2026-12-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "fauxpilot",
+      "name": "fauxpilot",
+      "url": "https://github.com/fauxpilot/fauxpilot",
+      "description": "FauxPilot - an open-source alternative to GitHub Copilot server",
+      "category": "open-source-directories",
+      "github": "https://github.com/fauxpilot/fauxpilot",
+      "license": "MIT",
+      "stars": 14624,
+      "language": "Python",
+      "pushed_at": "2024-04-09",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "ubicloud",
+      "name": "ubicloud",
+      "url": "https://github.com/ubicloud/ubicloud",
+      "description": "Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services.",
+      "category": "open-source-directories",
+      "tags": [
+        "bare-metal",
+        "cloud",
+        "github-actions",
+        "hosting"
+      ],
+      "github": "https://github.com/ubicloud/ubicloud",
+      "license": "AGPL-3.0",
+      "stars": 12472,
+      "language": "Ruby",
+      "pushed_at": "2026-12-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "finetune",
+      "name": "FineTune",
+      "url": "https://github.com/ronitsingh10/FineTune",
+      "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.",
+      "category": "open-source-directories",
+      "tags": [
+        "audio",
+        "audio-control",
+        "audio-utility",
+        "autoeq"
+      ],
+      "github": "https://github.com/ronitsingh10/FineTune",
+      "license": "GPL-3.0",
+      "stars": 10524,
+      "language": "Swift",
+      "pushed_at": "2026-07-09",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "internvl",
+      "name": "InternVL",
+      "url": "https://github.com/OpenGVLab/InternVL",
+      "description": "[CVPR 2024 Oral] InternVL Family: A Pioneering Open-Source Alternative to GPT-4o. 接近GPT-4o表现的开源多模态对话模型",
+      "category": "open-source-directories",
+      "tags": [
+        "gpt",
+        "gpt-4o",
+        "gpt-4v",
+        "image-classification"
+      ],
+      "github": "https://github.com/OpenGVLab/InternVL",
+      "license": "MIT",
+      "stars": 10177,
+      "language": "Python",
+      "pushed_at": "2025-09-22",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "instatic",
+      "name": "Instatic",
+      "url": "https://github.com/CoreBunch/Instatic",
+      "description": "The open-source alternative to Webflow, Framer and WordPress. Agentic self-hosted visual CMS outputting clean static pages. Users, roles, plugins, content, database, it's all there.",
+      "category": "open-source-directories",
+      "tags": [
+        "cms",
+        "css",
+        "css-framework",
+        "page-builder"
+      ],
+      "github": "https://github.com/CoreBunch/Instatic",
+      "license": "MIT",
+      "stars": 9211,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "open-source-alternatives",
+      "name": "Open Source Alternatives",
+      "url": "https://github.com/btw-so/open-source-alternatives",
+      "description": "List of open-source alternatives to everyday SaaS products.",
+      "category": "open-source-directories",
+      "github": "https://github.com/btw-so/open-source-alternatives",
+      "license": "MIT",
+      "stars": 9155,
+      "pushed_at": "2024-11-08",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "laverna",
+      "name": "laverna",
+      "url": "https://github.com/Laverna/laverna",
+      "description": "Laverna is a JavaScript note taking application with Markdown editor and encryption support. Consider it like open source alternative to Evernote.",
+      "category": "open-source-directories",
+      "tags": [
+        "laverna",
+        "note-taking",
+        "peer-to-peer",
+        "socket-io"
+      ],
+      "github": "https://github.com/Laverna/laverna",
+      "license": "MPL-2.0",
+      "stars": 9154,
+      "language": "JavaScript",
+      "pushed_at": "2021-05-30",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "hanko",
+      "name": "hanko",
+      "url": "https://github.com/teamhanko/hanko",
+      "description": "Modern authentication, on your terms. Open source alternative to Auth0, Clerk, WorkOS, Stytch.",
+      "category": "open-source-directories",
+      "tags": [
+        "2fa",
+        "authentication",
+        "ciam",
+        "fido2"
+      ],
+      "github": "https://github.com/teamhanko/hanko",
+      "license": "AGPL-3.0",
+      "stars": 9099,
+      "language": "Go",
+      "pushed_at": "2026-12-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "voiceink",
+      "name": "VoiceInk",
+      "url": "https://github.com/Beingpax/VoiceInk",
+      "description": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription",
+      "category": "open-source-directories",
+      "tags": [
+        "macos",
+        "macos-app",
+        "swift"
+      ],
+      "github": "https://github.com/Beingpax/VoiceInk",
+      "stars": 7413,
+      "language": "Swift",
+      "pushed_at": "2026-12-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "openpanel",
+      "name": "openpanel",
+      "url": "https://github.com/Openpanel-dev/openpanel",
+      "description": "OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting.",
+      "category": "open-source-directories",
+      "tags": [
+        "alternative",
+        "analytics",
+        "open-source",
+        "privacy"
+      ],
+      "github": "https://github.com/Openpanel-dev/openpanel",
+      "license": "AGPL-3.0",
+      "stars": 7398,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
       "added_at": "2026-12-19"
     },
     {
@@ -149,6 +612,742 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": true,
       "agent": "seed",
+      "added_at": "2026-12-19",
+      "stars": 6983,
+      "pushed_at": "2026-12-19"
+    },
+    {
+      "slug": "ai-youtube-shorts-generator",
+      "name": "AI Youtube Shorts Generator",
+      "url": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
+      "description": "Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no...",
+      "category": "open-source-directories",
+      "tags": [
+        "2short-ai-alternative",
+        "ai-clip-generator",
+        "ai-clipping",
+        "auto-clip"
+      ],
+      "github": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
+      "license": "MIT",
+      "stars": 6828,
+      "language": "Python",
+      "pushed_at": "2026-12-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "freeboard",
+      "name": "freeboard",
+      "url": "https://github.com/Freeboard/freeboard",
+      "description": "A damn-sexy, open source real-time dashboard builder for IOT and other web mashups. A free open-source alternative to Geckoboard.",
+      "category": "open-source-directories",
+      "github": "https://github.com/Freeboard/freeboard",
+      "license": "MIT",
+      "stars": 6505,
+      "language": "JavaScript",
+      "pushed_at": "2023-09-23",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "opensky",
+      "name": "opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "category": "open-source-directories",
+      "tags": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use"
+      ],
+      "github": "https://github.com/saadkamal/opensky",
+      "license": "MIT",
+      "stars": 5913,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "cheating-daddy",
+      "name": "Cheating Daddy",
+      "url": "https://github.com/sohzm/cheating-daddy",
+      "description": "Cheating Daddy: free, open-source alternative to Cluely, Final Round AI, Interview Coder, Parakeet AI and LockedIn AI. Real-time AI answers for live interviews, meetings and calls. Hidden from screen sharing. Runs...",
+      "category": "open-source-directories",
+      "tags": [
+        "ai-assistant",
+        "ai-copilot",
+        "ai-interview-assistant",
+        "ai-meeting-assistant"
+      ],
+      "github": "https://github.com/sohzm/cheating-daddy",
+      "license": "GPL-3.0",
+      "stars": 5744,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-17",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "usesend",
+      "name": "useSend",
+      "url": "https://github.com/usesend/useSend",
+      "description": "Open source alternative to Resend, Sendgrid, Postmark etc.",
+      "category": "open-source-directories",
+      "tags": [
+        "email",
+        "hacktoberfest",
+        "postmark",
+        "resend"
+      ],
+      "github": "https://github.com/usesend/useSend",
+      "license": "AGPL-3.0",
+      "stars": 4898,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "graphic-walker",
+      "name": "Graphic Walker",
+      "url": "https://github.com/Kanaries/graphic-walker",
+      "description": "An open source alternative to Tableau. Embeddable visual analytic",
+      "category": "open-source-directories",
+      "tags": [
+        "bi",
+        "data",
+        "data-analysis",
+        "data-mining"
+      ],
+      "github": "https://github.com/Kanaries/graphic-walker",
+      "license": "Apache-2.0",
+      "stars": 3520,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-18",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "opengist",
+      "name": "opengist",
+      "url": "https://github.com/thomiceli/opengist",
+      "description": "Self-hosted pastebin powered by Git, open-source alternative to Github Gist.",
+      "category": "open-source-directories",
+      "tags": [
+        "docker",
+        "gist",
+        "git",
+        "go"
+      ],
+      "github": "https://github.com/thomiceli/opengist",
+      "license": "AGPL-3.0",
+      "stars": 3439,
+      "language": "Go",
+      "pushed_at": "2026-12-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "open-computer-use",
+      "name": "Open Computer Use",
+      "url": "https://github.com/iFurySt/open-computer-use",
+      "description": "Open Computer Use – Open-Source Alternative to Codex Computer Use",
+      "category": "open-source-directories",
+      "tags": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "claude-code"
+      ],
+      "github": "https://github.com/iFurySt/open-computer-use",
+      "license": "MIT",
+      "stars": 3305,
+      "language": "Swift",
+      "pushed_at": "2026-12-13",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "spliit",
+      "name": "spliit",
+      "url": "https://github.com/spliit-app/spliit",
+      "description": "Free and Open Source Alternative to Splitwise. Share expenses with your friends and family.",
+      "category": "open-source-directories",
+      "tags": [
+        "nextjs",
+        "react",
+        "shadcn-ui",
+        "splitwise"
+      ],
+      "github": "https://github.com/spliit-app/spliit",
+      "license": "MIT",
+      "stars": 3147,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-17",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "openasar",
+      "name": "OpenAsar",
+      "url": "https://github.com/GooseMod/OpenAsar",
+      "description": "Open-source alternative of Discord desktop's app.asar",
+      "category": "open-source-directories",
+      "github": "https://github.com/GooseMod/OpenAsar",
+      "license": "AGPL-3.0",
+      "stars": 3035,
+      "language": "JavaScript",
+      "pushed_at": "2026-07-24",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "doop",
+      "name": "doop",
+      "url": "https://github.com/doop-design/doop",
+      "description": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.",
+      "category": "open-source-directories",
+      "tags": [
+        "ai-agents",
+        "canvas",
+        "claude",
+        "claude-code"
+      ],
+      "github": "https://github.com/doop-design/doop",
+      "license": "AGPL-3.0",
+      "stars": 2842,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "open-web-analytics",
+      "name": "Open Web Analytics",
+      "url": "https://github.com/Open-Web-Analytics/Open-Web-Analytics",
+      "description": "Official repository for Open Web Analytics which is an open source alternative to commercial tools such as Google Analytics. Stay in control of the data you collect about the use of your website or app. Please...",
+      "category": "open-source-directories",
+      "tags": [
+        "owa",
+        "php",
+        "privacy",
+        "web-analytics"
+      ],
+      "github": "https://github.com/Open-Web-Analytics/Open-Web-Analytics",
+      "license": "GPL-2.0",
+      "stars": 2711,
+      "language": "PHP",
+      "pushed_at": "2026-12-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "kandan",
+      "name": "kandan",
+      "url": "https://github.com/DamageLabs/kandan",
+      "description": "Kandan is an Open Source Alternative to HipChat",
+      "category": "open-source-directories",
+      "github": "https://github.com/DamageLabs/kandan",
+      "stars": 2682,
+      "language": "TypeScript",
+      "pushed_at": "2026-04-06",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "laudspeaker",
+      "name": "laudspeaker",
+      "url": "https://github.com/laudspeaker/laudspeaker",
+      "description": "Laudspeaker is an Open Source Customer Engagement and Product Onboarding Platform. Open Source alternative to Braze / One Signal / Customer Io / Appcues / Pendo . Use Laudspeaker to design product onboarding flows...",
+      "category": "open-source-directories",
+      "tags": [
+        "checklist-guides",
+        "customer-engagement",
+        "customer-journey",
+        "email-marketing"
+      ],
+      "github": "https://github.com/laudspeaker/laudspeaker",
+      "stars": 2637,
+      "language": "TypeScript",
+      "pushed_at": "2026-07-10",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "better-shot",
+      "name": "Better Shot",
+      "url": "https://github.com/KartikLabhshetwar/better-shot",
+      "description": "Screenshot, screen recording, and video editor for macOS. Native SwiftUI app with capture deck, 75+ customizable shortcuts, URL scheme automation, and self-hosted cloud sharing. Open-source alternative to CleanShot X...",
+      "category": "open-source-directories",
+      "tags": [
+        "annotation-tool",
+        "automation",
+        "capture-tool",
+        "cleanshot-alternative"
+      ],
+      "github": "https://github.com/KartikLabhshetwar/better-shot",
+      "stars": 2497,
+      "language": "Swift",
+      "pushed_at": "2026-10-24",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "usertour",
+      "name": "usertour",
+      "url": "https://github.com/usertour/usertour",
+      "description": "Usertour is an open-source user onboarding platform. It allows you to create in-app product tours, checklists, and surveys in minutes—effortlessly and with full control.The open-source alternative to Userflow and Appcues",
+      "category": "open-source-directories",
+      "tags": [
+        "announcements",
+        "appcues",
+        "chameleon",
+        "checklist"
+      ],
+      "github": "https://github.com/usertour/usertour",
+      "stars": 2348,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-17",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "paca",
+      "name": "paca",
+      "url": "https://github.com/Paca-AI/paca",
+      "description": "Non-profit, community-owned and free forever: an AI-native, open-source alternative to Jira, Trello, ClickUp & Monday, where humans and AI agents work as equals on the same Scrum board. Self-hosted, fully...",
+      "category": "open-source-directories",
+      "tags": [
+        "agile",
+        "ai-agent",
+        "ai-agents",
+        "ai-native"
+      ],
+      "github": "https://github.com/Paca-AI/paca",
+      "license": "Apache-2.0",
+      "stars": 2211,
+      "language": "Go",
+      "pushed_at": "2026-12-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "piko",
+      "name": "piko",
+      "url": "https://github.com/andydunstall/piko",
+      "description": "An open-source alternative to Ngrok, designed to serve production traffic and be simple to host (particularly on Kubernetes)",
+      "category": "open-source-directories",
+      "tags": [
+        "golang",
+        "http",
+        "http-proxy",
+        "reverse-proxy"
+      ],
+      "github": "https://github.com/andydunstall/piko",
+      "license": "MIT",
+      "stars": 2207,
+      "language": "Go",
+      "pushed_at": "2026-11-09",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "proxitok",
+      "name": "ProxiTok",
+      "url": "https://github.com/pablouser1/ProxiTok",
+      "description": "Open source alternative frontend for TikTok made using PHP",
+      "category": "open-source-directories",
+      "tags": [
+        "alternative-frontends",
+        "php",
+        "proxitok",
+        "tiktok"
+      ],
+      "github": "https://github.com/pablouser1/ProxiTok",
+      "license": "AGPL-3.0",
+      "stars": 2168,
+      "language": "PHP",
+      "pushed_at": "2025-05-31",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "mac-cleaner-cli",
+      "name": "Mac Cleaner Cli",
+      "url": "https://github.com/guhcostan/mac-cleaner-cli",
+      "description": "Free macOS CLI to clean disk space — caches, logs, Homebrew, Xcode. Open-source alternative to CleanMyMac",
+      "category": "open-source-directories",
+      "tags": [
+        "cache",
+        "cache-cleaner",
+        "cleanup",
+        "cli"
+      ],
+      "github": "https://github.com/guhcostan/mac-cleaner-cli",
+      "license": "MIT",
+      "stars": 2066,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-17",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "docs-mcp-server",
+      "name": "Docs Mcp Server",
+      "url": "https://github.com/arabold/docs-mcp-server",
+      "description": "Grounded Docs MCP Server: Open-Source Alternative to Context7, Nia, and Ref.Tools",
+      "category": "open-source-directories",
+      "tags": [
+        "agentic-ai",
+        "copilot",
+        "cursor",
+        "llm"
+      ],
+      "github": "https://github.com/arabold/docs-mcp-server",
+      "license": "MIT",
+      "stars": 1979,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-13",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "context-engineering-kit",
+      "name": "Context Engineering Kit",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit",
+      "description": "Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravity, Gemini CLI, and others. Includes CodeRabbit open-source alternative.",
+      "category": "open-source-directories",
+      "tags": [
+        "agent",
+        "ai",
+        "claude",
+        "cline"
+      ],
+      "github": "https://github.com/NeoLabHQ/context-engineering-kit",
+      "license": "GPL-3.0",
+      "stars": 1903,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-12",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "frp-panel",
+      "name": "Frp Panel",
+      "url": "https://github.com/VaalaCat/frp-panel",
+      "description": "a multi node frp webui and for https://github.com/fatedier/frp server and client management, which makes this project a Cloudflare Tunnel/Tailscale Funnel/Ngork platform and agent open source alternative",
+      "category": "open-source-directories",
+      "github": "https://github.com/VaalaCat/frp-panel",
+      "license": "AGPL-3.0",
+      "stars": 1889,
+      "language": "TypeScript",
+      "pushed_at": "2026-11-29",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "trickystoreoss",
+      "name": "TrickyStoreOSS",
+      "url": "https://github.com/beakthoven/TrickyStoreOSS",
+      "description": "Open source alternative to proprietary Tricky Store module",
+      "category": "open-source-directories",
+      "github": "https://github.com/beakthoven/TrickyStoreOSS",
+      "license": "GPL-3.0",
+      "stars": 1639,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-15",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "alternativeto",
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net",
+      "description": "Crowdsourced software recommendation directory helping users discover alternatives to popular apps and SaaS tools.",
+      "category": "open-source-directories",
+      "tags": [
+        "alternatives",
+        "software",
+        "directory"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "betalist",
+      "name": "BetaList",
+      "url": "https://betalist.com",
+      "description": "Startup discovery platform featuring early-stage internet products and beta launches before mainstream press.",
+      "category": "launch-platforms",
+      "tags": [
+        "beta",
+        "launch",
+        "startups"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "capterra",
+      "name": "Capterra",
+      "url": "https://www.capterra.com",
+      "description": "B2B software discovery and comparison directory covering SaaS categories with buyer reviews.",
+      "category": "saas-review-platforms",
+      "tags": [
+        "reviews",
+        "comparison",
+        "b2b"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "devhunt",
+      "name": "DevHunt",
+      "url": "https://devhunt.org",
+      "description": "Open-source weekly launchpad built specifically for developer tools, APIs, and technical SaaS products.",
+      "category": "launch-platforms",
+      "tags": [
+        "devtools",
+        "launch",
+        "open-source"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "fazier",
+      "name": "Fazier",
+      "url": "https://fazier.com",
+      "description": "Startup launch directory offering daily product rankings, reviews, and evergreen product pages.",
+      "category": "launch-platforms",
+      "tags": [
+        "launch",
+        "saas",
+        "directory"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "futurepedia",
+      "name": "Futurepedia",
+      "url": "https://www.futurepedia.io",
+      "description": "Large searchable AI software directory organizing tools by category, pricing model, and workflow task.",
+      "category": "ai-tool-directories",
+      "tags": [
+        "ai-directory",
+        "tools",
+        "discovery"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "futuretools",
+      "name": "FutureTools",
+      "url": "https://www.futuretools.io",
+      "description": "Curated AI tool directory filtered by capability, pricing, and practical productivity workflows.",
+      "category": "ai-tool-directories",
+      "tags": [
+        "ai-directory",
+        "curated",
+        "tools"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "g2",
+      "name": "G2",
+      "url": "https://www.g2.com",
+      "description": "Enterprise and SMB B2B software review marketplace hosting verified user ratings and category grids.",
+      "category": "saas-review-platforms",
+      "tags": [
+        "reviews",
+        "b2b",
+        "marketplace"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "hacker-news-show-hn",
+      "name": "Hacker News (Show HN)",
+      "url": "https://news.ycombinator.com/show",
+      "description": "Community feed where developers share new software, open-source tools, and indie products for technical feedback.",
+      "category": "indie-maker-communities",
+      "tags": [
+        "community",
+        "launch",
+        "developers"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "indie-hackers",
+      "name": "Indie Hackers",
+      "url": "https://www.indiehackers.com/products",
+      "description": "Founder community and product database where bootstrapped makers share revenue updates and launches.",
+      "category": "indie-maker-communities",
+      "tags": [
+        "indie",
+        "community",
+        "bootstrapped"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "launching-next",
+      "name": "Launching Next",
+      "url": "https://www.launchingnext.com",
+      "description": "Daily startup showcase listing newly launched SaaS apps, digital tools, and early-stage ventures.",
+      "category": "launch-platforms",
+      "tags": [
+        "startups",
+        "launch",
+        "directory"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "libhunt",
+      "name": "LibHunt",
+      "url": "https://www.libhunt.com",
+      "description": "Automated open-source library and software alternative tracker grouped by language and ecosystem.",
+      "category": "open-source-directories",
+      "tags": [
+        "open-source",
+        "alternatives",
+        "github"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "microlaunch",
+      "name": "MicroLaunch",
+      "url": "https://microlaunch.net",
+      "description": "Indie maker launch platform focused on micro-SaaS products with extended monthly feedback cycles.",
+      "category": "launch-platforms",
+      "tags": [
+        "micro-saas",
+        "indie",
+        "launch"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "openlaunch",
+      "name": "OpenLaunch",
+      "url": "https://openlaunch.ai",
+      "description": "Community-driven product launch directory designed for open-source tools and independent builders.",
+      "category": "launch-platforms",
+      "tags": [
+        "open-source",
+        "launch",
+        "indie"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "peerlist-launchpad",
+      "name": "Peerlist Launchpad",
+      "url": "https://peerlist.io/launchpad",
+      "description": "Professional builder network running a weekly product launchpad for designers, engineers, and founders.",
+      "category": "indie-maker-communities",
+      "tags": [
+        "community",
+        "launch",
+        "builders"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
       "added_at": "2026-12-19"
     },
     {
@@ -168,6 +1367,70 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "saashub",
+      "name": "SaaSHub",
+      "url": "https://www.saashub.com",
+      "description": "Independent software marketplace and alternative finder indexing thousands of SaaS tools and startups.",
+      "category": "open-source-directories",
+      "tags": [
+        "alternatives",
+        "saas",
+        "directory"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "sideprojectors",
+      "name": "SideProjectors",
+      "url": "https://www.sideprojectors.com",
+      "description": "Marketplace and showcase community for indie side projects, micro-SaaS apps, and developer builds.",
+      "category": "indie-maker-communities",
+      "tags": [
+        "side-project",
+        "indie",
+        "marketplace"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "sourceforge",
+      "name": "SourceForge",
+      "url": "https://sourceforge.net",
+      "description": "Long-running open-source and business software directory supporting downloads, reviews, and comparisons.",
+      "category": "open-source-directories",
+      "tags": [
+        "open-source",
+        "directory",
+        "software"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "startupstash",
+      "name": "StartupStash",
+      "url": "https://startupstash.com",
+      "description": "Categorized directory of tools and resources built for startups, founders, and early-stage product teams.",
+      "category": "ai-tool-directories",
+      "tags": [
+        "startups",
+        "resources",
+        "directory"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
       "slug": "thereisanaiforthat",
       "name": "There's An AI For That",
       "url": "https://theresanaiforthat.com",
@@ -181,6 +1444,70 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": true,
       "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "tinystartups",
+      "name": "TinyStartups",
+      "url": "https://www.tinystartups.com",
+      "description": "Discovery platform and directory showcasing small, bootstrapped, and indie-built online businesses.",
+      "category": "indie-maker-communities",
+      "tags": [
+        "bootstrapped",
+        "indie",
+        "directory"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "toolify",
+      "name": "Toolify",
+      "url": "https://www.toolify.ai",
+      "description": "Categorized AI tool directory indexing thousands of AI apps with traffic rankings and use-case tags.",
+      "category": "ai-tool-directories",
+      "tags": [
+        "ai-directory",
+        "saas",
+        "discovery"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "twelve-tools",
+      "name": "Twelve Tools",
+      "url": "https://twelve.tools",
+      "description": "Daily curated launch site highlighting new web tools, AI utilities, and indie maker releases.",
+      "category": "launch-platforms",
+      "tags": [
+        "launch",
+        "daily",
+        "indie"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "uneed",
+      "name": "Uneed",
+      "url": "https://www.uneed.best",
+      "description": "Curated daily launch directory for web apps, AI products, and indie maker tools with queue scheduling.",
+      "category": "launch-platforms",
+      "tags": [
+        "launch",
+        "directory",
+        "indie"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
       "added_at": "2026-12-19"
     }
   ]

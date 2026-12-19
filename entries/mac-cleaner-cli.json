@@ -1,0 +1,21 @@
+{
+  "name": "Mac Cleaner Cli",
+  "url": "https://github.com/guhcostan/mac-cleaner-cli",
+  "description": "Free macOS CLI to clean disk space — caches, logs, Homebrew, Xcode. Open-source alternative to CleanMyMac",
+  "category": "open-source-directories",
+  "tags": [
+    "cache",
+    "cache-cleaner",
+    "cleanup",
+    "cli"
+  ],
+  "github": "https://github.com/guhcostan/mac-cleaner-cli",
+  "license": "MIT",
+  "stars": 2066,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

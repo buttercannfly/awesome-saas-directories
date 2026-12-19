@@ -1,0 +1,21 @@
+{
+  "name": "Cheating Daddy",
+  "url": "https://github.com/sohzm/cheating-daddy",
+  "description": "Cheating Daddy: free, open-source alternative to Cluely, Final Round AI, Interview Coder, Parakeet AI and LockedIn AI. Real-time AI answers for live interviews, meetings and calls. Hidden from screen sharing. Runs...",
+  "category": "open-source-directories",
+  "tags": [
+    "ai-assistant",
+    "ai-copilot",
+    "ai-interview-assistant",
+    "ai-meeting-assistant"
+  ],
+  "github": "https://github.com/sohzm/cheating-daddy",
+  "license": "GPL-3.0",
+  "stars": 5744,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

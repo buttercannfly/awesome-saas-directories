@@ -1,0 +1,15 @@
+{
+  "name": "fauxpilot",
+  "url": "https://github.com/fauxpilot/fauxpilot",
+  "description": "FauxPilot - an open-source alternative to GitHub Copilot server",
+  "category": "open-source-directories",
+  "github": "https://github.com/fauxpilot/fauxpilot",
+  "license": "MIT",
+  "stars": 14624,
+  "language": "Python",
+  "pushed_at": "2024-04-09",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

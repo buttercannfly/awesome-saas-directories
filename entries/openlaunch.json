@@ -1,0 +1,15 @@
+{
+  "name": "OpenLaunch",
+  "url": "https://openlaunch.ai",
+  "description": "Community-driven product launch directory designed for open-source tools and independent builders.",
+  "category": "launch-platforms",
+  "tags": [
+    "open-source",
+    "launch",
+    "indie"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

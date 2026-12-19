@@ -1,0 +1,15 @@
+{
+  "name": "FutureTools",
+  "url": "https://www.futuretools.io",
+  "description": "Curated AI tool directory filtered by capability, pricing, and practical productivity workflows.",
+  "category": "ai-tool-directories",
+  "tags": [
+    "ai-directory",
+    "curated",
+    "tools"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

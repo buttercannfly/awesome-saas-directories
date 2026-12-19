@@ -1,0 +1,20 @@
+{
+  "name": "laudspeaker",
+  "url": "https://github.com/laudspeaker/laudspeaker",
+  "description": "Laudspeaker is an Open Source Customer Engagement and Product Onboarding Platform. Open Source alternative to Braze / One Signal / Customer Io / Appcues / Pendo . Use Laudspeaker to design product onboarding flows...",
+  "category": "open-source-directories",
+  "tags": [
+    "checklist-guides",
+    "customer-engagement",
+    "customer-journey",
+    "email-marketing"
+  ],
+  "github": "https://github.com/laudspeaker/laudspeaker",
+  "stars": 2637,
+  "language": "TypeScript",
+  "pushed_at": "2026-07-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

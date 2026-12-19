@@ -1,0 +1,15 @@
+{
+  "name": "Twelve Tools",
+  "url": "https://twelve.tools",
+  "description": "Daily curated launch site highlighting new web tools, AI utilities, and indie maker releases.",
+  "category": "launch-platforms",
+  "tags": [
+    "launch",
+    "daily",
+    "indie"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Futurepedia",
+  "url": "https://www.futurepedia.io",
+  "description": "Large searchable AI software directory organizing tools by category, pricing model, and workflow task.",
+  "category": "ai-tool-directories",
+  "tags": [
+    "ai-directory",
+    "tools",
+    "discovery"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

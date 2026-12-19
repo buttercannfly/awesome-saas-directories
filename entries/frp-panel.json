@@ -1,0 +1,15 @@
+{
+  "name": "Frp Panel",
+  "url": "https://github.com/VaalaCat/frp-panel",
+  "description": "a multi node frp webui and for https://github.com/fatedier/frp server and client management, which makes this project a Cloudflare Tunnel/Tailscale Funnel/Ngork platform and agent open source alternative",
+  "category": "open-source-directories",
+  "github": "https://github.com/VaalaCat/frp-panel",
+  "license": "AGPL-3.0",
+  "stars": 1889,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-29",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

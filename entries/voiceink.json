@@ -1,0 +1,19 @@
+{
+  "name": "VoiceInk",
+  "url": "https://github.com/Beingpax/VoiceInk",
+  "description": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription",
+  "category": "open-source-directories",
+  "tags": [
+    "macos",
+    "macos-app",
+    "swift"
+  ],
+  "github": "https://github.com/Beingpax/VoiceInk",
+  "stars": 7413,
+  "language": "Swift",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

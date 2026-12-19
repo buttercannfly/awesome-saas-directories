@@ -1,0 +1,21 @@
+{
+  "name": "InternVL",
+  "url": "https://github.com/OpenGVLab/InternVL",
+  "description": "[CVPR 2024 Oral] InternVL Family: A Pioneering Open-Source Alternative to GPT-4o. 接近GPT-4o表现的开源多模态对话模型",
+  "category": "open-source-directories",
+  "tags": [
+    "gpt",
+    "gpt-4o",
+    "gpt-4v",
+    "image-classification"
+  ],
+  "github": "https://github.com/OpenGVLab/InternVL",
+  "license": "MIT",
+  "stars": 10177,
+  "language": "Python",
+  "pushed_at": "2025-09-22",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

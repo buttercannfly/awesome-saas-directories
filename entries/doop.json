@@ -1,0 +1,21 @@
+{
+  "name": "doop",
+  "url": "https://github.com/doop-design/doop",
+  "description": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.",
+  "category": "open-source-directories",
+  "tags": [
+    "ai-agents",
+    "canvas",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/doop-design/doop",
+  "license": "AGPL-3.0",
+  "stars": 2842,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

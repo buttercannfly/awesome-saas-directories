@@ -1,0 +1,15 @@
+{
+  "name": "SourceForge",
+  "url": "https://sourceforge.net",
+  "description": "Long-running open-source and business software directory supporting downloads, reviews, and comparisons.",
+  "category": "open-source-directories",
+  "tags": [
+    "open-source",
+    "directory",
+    "software"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

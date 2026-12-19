@@ -1,0 +1,21 @@
+{
+  "name": "Instatic",
+  "url": "https://github.com/CoreBunch/Instatic",
+  "description": "The open-source alternative to Webflow, Framer and WordPress. Agentic self-hosted visual CMS outputting clean static pages. Users, roles, plugins, content, database, it's all there.",
+  "category": "open-source-directories",
+  "tags": [
+    "cms",
+    "css",
+    "css-framework",
+    "page-builder"
+  ],
+  "github": "https://github.com/CoreBunch/Instatic",
+  "license": "MIT",
+  "stars": 9211,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

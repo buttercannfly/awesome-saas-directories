@@ -1,0 +1,21 @@
+{
+  "name": "ProxiTok",
+  "url": "https://github.com/pablouser1/ProxiTok",
+  "description": "Open source alternative frontend for TikTok made using PHP",
+  "category": "open-source-directories",
+  "tags": [
+    "alternative-frontends",
+    "php",
+    "proxitok",
+    "tiktok"
+  ],
+  "github": "https://github.com/pablouser1/ProxiTok",
+  "license": "AGPL-3.0",
+  "stars": 2168,
+  "language": "PHP",
+  "pushed_at": "2025-05-31",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

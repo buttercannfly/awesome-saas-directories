@@ -1,0 +1,21 @@
+{
+  "name": "hanko",
+  "url": "https://github.com/teamhanko/hanko",
+  "description": "Modern authentication, on your terms. Open source alternative to Auth0, Clerk, WorkOS, Stytch.",
+  "category": "open-source-directories",
+  "tags": [
+    "2fa",
+    "authentication",
+    "ciam",
+    "fido2"
+  ],
+  "github": "https://github.com/teamhanko/hanko",
+  "license": "AGPL-3.0",
+  "stars": 9099,
+  "language": "Go",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

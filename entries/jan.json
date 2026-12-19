@@ -1,0 +1,20 @@
+{
+  "name": "jan",
+  "url": "https://github.com/janhq/jan",
+  "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+  "category": "open-source-directories",
+  "tags": [
+    "chatgpt",
+    "gpt",
+    "llamacpp",
+    "llm"
+  ],
+  "github": "https://github.com/janhq/jan",
+  "stars": 46745,
+  "language": "Rust",
+  "pushed_at": "2026-11-23",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

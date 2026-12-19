@@ -1,0 +1,21 @@
+{
+  "name": "opensky",
+  "url": "https://github.com/saadkamal/opensky",
+  "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+  "category": "open-source-directories",
+  "tags": [
+    "ai-agent",
+    "chatgpt",
+    "codex",
+    "computer-use"
+  ],
+  "github": "https://github.com/saadkamal/opensky",
+  "license": "MIT",
+  "stars": 5913,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Docs Mcp Server",
+  "url": "https://github.com/arabold/docs-mcp-server",
+  "description": "Grounded Docs MCP Server: Open-Source Alternative to Context7, Nia, and Ref.Tools",
+  "category": "open-source-directories",
+  "tags": [
+    "agentic-ai",
+    "copilot",
+    "cursor",
+    "llm"
+  ],
+  "github": "https://github.com/arabold/docs-mcp-server",
+  "license": "MIT",
+  "stars": 1979,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

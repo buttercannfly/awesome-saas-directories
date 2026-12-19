@@ -1,0 +1,21 @@
+{
+  "name": "openpanel",
+  "url": "https://github.com/Openpanel-dev/openpanel",
+  "description": "OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting.",
+  "category": "open-source-directories",
+  "tags": [
+    "alternative",
+    "analytics",
+    "open-source",
+    "privacy"
+  ],
+  "github": "https://github.com/Openpanel-dev/openpanel",
+  "license": "AGPL-3.0",
+  "stars": 7398,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

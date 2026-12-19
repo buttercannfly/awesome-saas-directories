@@ -1,0 +1,15 @@
+{
+  "name": "G2",
+  "url": "https://www.g2.com",
+  "description": "Enterprise and SMB B2B software review marketplace hosting verified user ratings and category grids.",
+  "category": "saas-review-platforms",
+  "tags": [
+    "reviews",
+    "b2b",
+    "marketplace"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

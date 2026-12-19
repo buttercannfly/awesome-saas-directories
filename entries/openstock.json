@@ -1,0 +1,21 @@
+{
+  "name": "OpenStock",
+  "url": "https://github.com/Open-Dev-Society/OpenStock",
+  "description": "OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free.",
+  "category": "open-source-directories",
+  "tags": [
+    "coderabbit",
+    "inngest",
+    "nextjs",
+    "shadcn-ui"
+  ],
+  "github": "https://github.com/Open-Dev-Society/OpenStock",
+  "license": "AGPL-3.0",
+  "stars": 22550,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

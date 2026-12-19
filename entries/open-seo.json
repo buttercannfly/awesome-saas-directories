@@ -1,0 +1,21 @@
+{
+  "name": "Open Seo",
+  "url": "https://github.com/every-app/open-seo",
+  "description": "Open source alternative to Semrush and Ahrefs",
+  "category": "open-source-directories",
+  "tags": [
+    "backlink-analysis",
+    "google-search-console-mc",
+    "keyword-research",
+    "mcp"
+  ],
+  "github": "https://github.com/every-app/open-seo",
+  "license": "MIT",
+  "stars": 30962,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

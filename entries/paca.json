@@ -1,0 +1,21 @@
+{
+  "name": "paca",
+  "url": "https://github.com/Paca-AI/paca",
+  "description": "Non-profit, community-owned and free forever: an AI-native, open-source alternative to Jira, Trello, ClickUp & Monday, where humans and AI agents work as equals on the same Scrum board. Self-hosted, fully...",
+  "category": "open-source-directories",
+  "tags": [
+    "agile",
+    "ai-agent",
+    "ai-agents",
+    "ai-native"
+  ],
+  "github": "https://github.com/Paca-AI/paca",
+  "license": "Apache-2.0",
+  "stars": 2211,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Open Computer Use",
+  "url": "https://github.com/iFurySt/open-computer-use",
+  "description": "Open Computer Use – Open-Source Alternative to Codex Computer Use",
+  "category": "open-source-directories",
+  "tags": [
+    "accessibility",
+    "ai-agent",
+    "ai-agents",
+    "claude-code"
+  ],
+  "github": "https://github.com/iFurySt/open-computer-use",
+  "license": "MIT",
+  "stars": 3305,
+  "language": "Swift",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "MicroLaunch",
+  "url": "https://microlaunch.net",
+  "description": "Indie maker launch platform focused on micro-SaaS products with extended monthly feedback cycles.",
+  "category": "launch-platforms",
+  "tags": [
+    "micro-saas",
+    "indie",
+    "launch"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

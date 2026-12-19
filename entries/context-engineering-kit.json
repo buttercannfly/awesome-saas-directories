@@ -1,0 +1,21 @@
+{
+  "name": "Context Engineering Kit",
+  "url": "https://github.com/NeoLabHQ/context-engineering-kit",
+  "description": "Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravity, Gemini CLI, and others. Includes CodeRabbit open-source alternative.",
+  "category": "open-source-directories",
+  "tags": [
+    "agent",
+    "ai",
+    "claude",
+    "cline"
+  ],
+  "github": "https://github.com/NeoLabHQ/context-engineering-kit",
+  "license": "GPL-3.0",
+  "stars": 1903,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}
