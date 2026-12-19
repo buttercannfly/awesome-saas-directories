@@ -2,7 +2,7 @@
 
 > Curated directory of SaaS launch platforms, AI tool directories, open-source alternative listings, and indie maker communities with automated CI link checks.
 
-## Protocol: ai-awesome/v1.1
+## Protocol: ai-awesome/v1.2
 - Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (Evergreen classics are accepted without an inactivity cutoff.), JSON schema, URL deduplication, and anti-fluff description hygiene.
 - No minimum project star count. Star check runs after quality checks pass as a lightweight community anti-spam gate.
 - Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
@@ -19,6 +19,7 @@ gh issue comment <ISSUE_NUMBER> --repo buttercannfly/awesome-saas-directories --
 launch-platforms, ai-tool-directories, open-source-directories, saas-review-platforms, indie-maker-communities, submission-automation, other
 
 ## Machine-Readable Endpoints
+- Searchable Web Directory: https://buttercannfly.github.io/awesome/saas-directories/
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/submit.schema.json
 - Complete JSON Index (75 entries): https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json
