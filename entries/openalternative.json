@@ -1,0 +1,17 @@
+{
+  "name": "OpenAlternative",
+  "url": "https://github.com/piotrkulpinski/open-source-alternatives",
+  "description": "Curated open-source directory cataloging free, self-hostable alternatives to popular proprietary SaaS products.",
+  "category": "open-source-directories",
+  "tags": [
+    "open-source",
+    "alternatives",
+    "saas"
+  ],
+  "github": "https://github.com/piotrkulpinski/open-source-alternatives",
+  "license": "CC0-1.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Product Hunt",
+  "url": "https://www.producthunt.com",
+  "description": "Major daily product discovery and launch platform where makers introduce new software, apps, and AI products.",
+  "category": "launch-platforms",
+  "tags": [
+    "launch",
+    "startups",
+    "community"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

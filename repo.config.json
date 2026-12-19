@@ -1,0 +1,134 @@
+{
+  "protocol": "ai-awesome/v1",
+  "owner": "buttercannfly",
+  "repo": "awesome-saas-directories",
+  "title": "Awesome SaaS Directories",
+  "emoji": "📣",
+  "tagline": "AI-First Awesome SaaS Directories & Launch Platforms — Product Launch Sites, AI Directories, Startup Listings & Indie Maker Tools. Star & submit via Issue or JSON PR for guaranteed instant auto-merge.",
+  "description": "📣 AI-First Awesome SaaS Directories & Launch Platforms — Startup Launch Sites, AI Directories & Indie Distribution Tools. Star & submit for instant auto-merge.",
+  "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites",
+  "topics": [
+    "awesome",
+    "awesome-list",
+    "saas",
+    "saas-directories",
+    "ai-directories",
+    "indie-hackers",
+    "micro-saas",
+    "product-launch",
+    "startup",
+    "ai-first",
+    "auto-merge"
+  ],
+  "categories": [
+    {
+      "id": "launch-platforms",
+      "title": "Product Launch & Upvote Platforms"
+    },
+    {
+      "id": "ai-tool-directories",
+      "title": "AI Tool & Agent Directories"
+    },
+    {
+      "id": "open-source-directories",
+      "title": "Open-Source & Alternative Directories"
+    },
+    {
+      "id": "saas-review-platforms",
+      "title": "SaaS Review, G2-Style & B2B Marketplaces"
+    },
+    {
+      "id": "indie-maker-communities",
+      "title": "Indie Hacker Communities & Showcases"
+    },
+    {
+      "id": "submission-automation",
+      "title": "Launch Kits & Submission Automation Tools"
+    },
+    {
+      "id": "other",
+      "title": "Other SaaS & Startup Directories"
+    }
+  ],
+  "sample_entry": {
+    "name": "Example AI Directory",
+    "url": "https://example.com",
+    "description": "High-signal directory for launching indie SaaS products, AI apps, and open-source tools.",
+    "category": "ai-tool-directories",
+    "tags": [
+      "directory",
+      "saas",
+      "launch"
+    ],
+    "submitted_by_ai": true,
+    "agent": "antigravity"
+  },
+  "siblings": [
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-mcp-servers",
+      "title": "Awesome MCP Servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-claude-code",
+      "title": "Awesome Claude Code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-agents",
+      "title": "Awesome AI Agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-tools",
+      "title": "Awesome AI Tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-devtools",
+      "title": "Awesome AI DevTools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-games",
+      "title": "Awesome Games",
+      "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-seo-tools",
+      "title": "Awesome SEO Tools",
+      "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-skills",
+      "title": "Awesome AI Skills",
+      "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-vibe-coding",
+      "title": "Awesome Vibe Coding",
+      "short_focus": "AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-saas-directories",
+      "title": "Awesome SaaS Directories",
+      "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-chrome-extensions",
+      "title": "Awesome Chrome Extensions",
+      "short_focus": "AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "AlternativeTo",
+  "url": "https://alternativeto.net",
+  "description": "Crowdsourced software recommendation directory helping users discover alternatives to popular apps and SaaS tools.",
+  "category": "open-source-directories",
+  "tags": [
+    "alternatives",
+    "software",
+    "directory"
+  ],
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

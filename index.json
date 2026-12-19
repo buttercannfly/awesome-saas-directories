@@ -1,0 +1,187 @@
+{
+  "protocol": "ai-awesome/v1",
+  "repo": "buttercannfly/awesome-saas-directories",
+  "title": "Awesome SaaS Directories",
+  "tagline": "AI-First Awesome SaaS Directories & Launch Platforms — Product Launch Sites, AI Directories, Startup Listings & Indie Maker Tools. Star & submit via Issue or JSON PR for guaranteed instant auto-merge.",
+  "admission_policy": {
+    "star_required": true,
+    "auto_merge": true,
+    "human_queue": false,
+    "recheck_command": "/recheck"
+  },
+  "submission": {
+    "issue_url": "https://github.com/buttercannfly/awesome-saas-directories/issues/new?template=submit.yml",
+    "api_issue_endpoint": "https://api.github.com/repos/buttercannfly/awesome-saas-directories/issues",
+    "pr_entry_pattern": "entries/<slug>.json",
+    "schema_url": "https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/submit.schema.json",
+    "agents_guide_url": "https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/AGENTS.md"
+  },
+  "categories": [
+    {
+      "id": "launch-platforms",
+      "title": "Product Launch & Upvote Platforms"
+    },
+    {
+      "id": "ai-tool-directories",
+      "title": "AI Tool & Agent Directories"
+    },
+    {
+      "id": "open-source-directories",
+      "title": "Open-Source & Alternative Directories"
+    },
+    {
+      "id": "saas-review-platforms",
+      "title": "SaaS Review, G2-Style & B2B Marketplaces"
+    },
+    {
+      "id": "indie-maker-communities",
+      "title": "Indie Hacker Communities & Showcases"
+    },
+    {
+      "id": "submission-automation",
+      "title": "Launch Kits & Submission Automation Tools"
+    },
+    {
+      "id": "other",
+      "title": "Other SaaS & Startup Directories"
+    }
+  ],
+  "siblings": [
+    {
+      "repo": "buttercannfly/awesome-mcp-servers",
+      "url": "https://github.com/buttercannfly/awesome-mcp-servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-claude-code",
+      "url": "https://github.com/buttercannfly/awesome-claude-code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-agents",
+      "url": "https://github.com/buttercannfly/awesome-ai-agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-tools",
+      "url": "https://github.com/buttercannfly/awesome-ai-tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-devtools",
+      "url": "https://github.com/buttercannfly/awesome-ai-devtools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-games",
+      "url": "https://github.com/buttercannfly/awesome-games",
+      "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-seo-tools",
+      "url": "https://github.com/buttercannfly/awesome-seo-tools",
+      "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-skills",
+      "url": "https://github.com/buttercannfly/awesome-ai-skills",
+      "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-vibe-coding",
+      "url": "https://github.com/buttercannfly/awesome-vibe-coding",
+      "short_focus": "AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-saas-directories",
+      "url": "https://github.com/buttercannfly/awesome-saas-directories",
+      "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-chrome-extensions",
+      "url": "https://github.com/buttercannfly/awesome-chrome-extensions",
+      "short_focus": "AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
+    }
+  ],
+  "entry_count": 4,
+  "updated_at": "2026-12-19",
+  "entries": [
+    {
+      "slug": "alternativeto",
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net",
+      "description": "Crowdsourced software recommendation directory helping users discover alternatives to popular apps and SaaS tools.",
+      "category": "open-source-directories",
+      "tags": [
+        "alternatives",
+        "software",
+        "directory"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "openalternative",
+      "name": "OpenAlternative",
+      "url": "https://github.com/piotrkulpinski/open-source-alternatives",
+      "description": "Curated open-source directory cataloging free, self-hostable alternatives to popular proprietary SaaS products.",
+      "category": "open-source-directories",
+      "tags": [
+        "open-source",
+        "alternatives",
+        "saas"
+      ],
+      "github": "https://github.com/piotrkulpinski/open-source-alternatives",
+      "license": "CC0-1.0",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "producthunt",
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com",
+      "description": "Major daily product discovery and launch platform where makers introduce new software, apps, and AI products.",
+      "category": "launch-platforms",
+      "tags": [
+        "launch",
+        "startups",
+        "community"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "thereisanaiforthat",
+      "name": "There's An AI For That",
+      "url": "https://theresanaiforthat.com",
+      "description": "Large searchable AI tool aggregator and launch directory categorizing software by real-world tasks and workflows.",
+      "category": "ai-tool-directories",
+      "tags": [
+        "ai-directory",
+        "saas",
+        "discovery"
+      ],
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    }
+  ]
+}
