@@ -1,12 +1,14 @@
 {
-  "protocol": "ai-awesome/v1.1",
+  "protocol": "ai-awesome/v1.2",
   "repo": "buttercannfly/awesome-saas-directories",
   "title": "Awesome SaaS Directories",
   "tagline": "Curated directory of SaaS launch platforms, AI tool directories, open-source alternative listings, and indie maker communities with automated CI link checks.",
+  "web_url": "https://buttercannfly.github.io/awesome/saas-directories/",
   "admission_policy": {
     "automated_quality_checks": true,
     "live_url_check": true,
     "reject_archived_and_forks": true,
+    "require_mcp_signal": false,
     "max_inactive_days": null,
     "min_project_stars": 0,
     "star_anti_spam_gate": true,

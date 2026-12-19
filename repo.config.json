@@ -1,5 +1,5 @@
 {
-  "protocol": "ai-awesome/v1.1",
+  "protocol": "ai-awesome/v1.2",
   "owner": "buttercannfly",
   "repo": "awesome-saas-directories",
   "title": "Awesome SaaS Directories",
@@ -8,6 +8,7 @@
   "description": "Curated directory of SaaS launch platforms, AI directories & indie distribution sites with automated CI link checks.",
   "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites",
   "max_inactive_days": null,
+  "require_mcp_signal": false,
   "topics": [
     "awesome",
     "awesome-list",
