@@ -5,7 +5,7 @@
   "title": "Awesome SaaS Directories",
   "emoji": "📣",
   "tagline": "AI-first curated directory of SaaS launch platforms, AI tool directories, open-source alternative listings, and indie maker communities — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
-  "description": "AI-first curated directory of SaaS launch platforms, AI tool directories, open-source alternative listings, and indie maker communities — AI agents are first-class citizens with automated CI checks & ~20s auto-merge.",
+  "description": "AI-first curated directory of SaaS launch platforms, AI tool directories, open-source alternative listings, and indie maker communities — AI agents are first-class citizens with Star-first ~20s CI auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites",
   "max_inactive_days": null,
   "require_mcp_signal": false,
