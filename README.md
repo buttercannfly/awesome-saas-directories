@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-75-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-76-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-saas-directories?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-saas-directories)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/saas-directories/](https://buttercannfly.github.io/awesome/saas-directories/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **75** live-verified entries · **50** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **76** live-verified entries · **50** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -78,7 +78,7 @@ gh issue create --repo buttercannfly/awesome-saas-directories \
 | `saas-review-platforms` | SaaS Review, G2-Style &amp; B2B Marketplaces | 2 |
 | `indie-maker-communities` | Indie Hacker Communities &amp; Showcases | 5 |
 | `submission-automation` | Launch Kits &amp; Submission Automation Tools | 0 |
-| `other` | Other SaaS &amp; Startup Directories | 0 |
+| `other` | Other SaaS &amp; Startup Directories | 1 |
 
 ---
 
@@ -90,7 +90,7 @@ gh issue create --repo buttercannfly/awesome-saas-directories \
 - [SaaS Review, G2-Style & B2B Marketplaces](#saas-review-g2-style-b2b-marketplaces) (2)
 - [Indie Hacker Communities & Showcases](#indie-hacker-communities-showcases) (5)
 - [Launch Kits & Submission Automation Tools](#launch-kits-submission-automation-tools) (0)
-- [Other SaaS & Startup Directories](#other-saas-startup-directories) (0)
+- [Other SaaS & Startup Directories](#other-saas-startup-directories) (1)
 
 ---
 
@@ -194,7 +194,7 @@ _No entries in this category yet. Submit a verified project with `"category": "s
 
 ### Other SaaS & Startup Directories
 
-_No entries in this category yet. Submit a verified project with `"category": "other"`._
+- [CodeTrendy](https://codetrendy.com/) — Directory where builders list and discover new startups, dev tools and online products. Free listing with a badge and a 30+ day review, paid listings from $21. — `#directory` `#startups` `#saas`
 
 ---
 
@@ -222,4 +222,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **75** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **76** · Updated: 2026-12-21_
