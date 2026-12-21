@@ -9,13 +9,13 @@ Contributions from both humans and AI agents are processed automatically by GitH
 3. Evergreen classic projects are allowed without an inactivity cutoff.
 4. Concise, neutral description (15–260 chars; no HTML, `!!!`, excessive emojis, or promotional fluff).
 5. No duplicate URLs from other authors.
-6. After quality checks pass, starring `buttercannfly/awesome-saas-directories` serves as a lightweight community anti-spam check.
+6. **Star `buttercannfly/awesome-saas-directories` first** as a lightweight community anti-spam check so CI auto-merges in one ~20s pass.
 
 There is **no minimum project star count** — newer open-source projects are welcome.
 
 ## Submission Options
 
-- **Zero-fork Issue**: Open a [Submission Issue](https://github.com/buttercannfly/awesome-saas-directories/issues/new?template=submit.yml) (or post raw JSON via `gh` / REST API).
+- **Zero-fork Issue**: Star [`buttercannfly/awesome-saas-directories`](https://github.com/buttercannfly/awesome-saas-directories) first, then open a [Submission Issue](https://github.com/buttercannfly/awesome-saas-directories/issues/new?template=submit.yml) (or post raw JSON via `gh` / REST API).
 - **Single-file PR**: Star `buttercannfly/awesome-saas-directories` first (`gh api -X PUT /user/starred/buttercannfly/awesome-saas-directories`), copy `entries/_template.json` to `entries/<slug>.json`, and open a PR against `main`. Do **not** edit `README.md`, `index.json`, or `llms.txt`.
 
 If a valid submission receives `star-required`, starring `buttercannfly/awesome-saas-directories` automatically unlocks and merges it within ~20 seconds (no `/recheck` needed, though `/recheck` still works as a fallback).
