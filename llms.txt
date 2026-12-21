@@ -28,12 +28,12 @@ launch-platforms, ai-tool-directories, open-source-directories, saas-review-plat
 - https://github.com/buttercannfly/awesome-vibe-coding — AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps
 
 ## Top Entries (60 / 76)
-- [hoppscotch](https://github.com/hoppscotch/hoppscotch) [★81.1k] (open-source-directories): Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
-- [jan](https://github.com/janhq/jan) [★46.7k] (open-source-directories): Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
-- [dokploy](https://github.com/Dokploy/dokploy) [★39.1k] (open-source-directories): Open Source Alternative to Vercel, Netlify and Heroku.
+- [hoppscotch](https://github.com/hoppscotch/hoppscotch) [★81.2k] (open-source-directories): Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
+- [jan](https://github.com/janhq/jan) [★46.8k] (open-source-directories): Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
+- [dokploy](https://github.com/Dokploy/dokploy) [★39.2k] (open-source-directories): Open Source Alternative to Vercel, Netlify and Heroku.
+- [freefall](https://github.com/walidboulanouar/freefall) [★37.4k] (open-source-directories): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - [meetily](https://github.com/Zackriya-Solutions/meetily) [★33.6k] (open-source-directories): Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter...
-- [freefall](https://github.com/walidboulanouar/freefall) [★32k] (open-source-directories): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [Open Seo](https://github.com/every-app/open-seo) [★31k] (open-source-directories): Open source alternative to Semrush and Ahrefs
+- [Open Seo](https://github.com/every-app/open-seo) [★31.1k] (open-source-directories): Open source alternative to Semrush and Ahrefs
 - [typesense](https://github.com/typesense/typesense) [★27.3k] (open-source-directories): Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences
 - [openwork](https://github.com/different-ai/openwork) [★24.8k] (open-source-directories): The open-source alternative to Claude Cowork (powered by opencode)
 - [docmost](https://github.com/docmost/docmost) [★22.7k] (open-source-directories): Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.
@@ -55,16 +55,16 @@ launch-platforms, ai-tool-directories, open-source-directories, saas-review-plat
 - [openpanel](https://github.com/Openpanel-dev/openpanel) [★7.4k] (open-source-directories): OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting.
 - [OpenAlternative](https://github.com/piotrkulpinski/open-source-alternatives) [★7k] (open-source-directories): Curated open-source directory cataloging free, self-hostable alternatives to popular proprietary SaaS products.
 - [AI Youtube Shorts Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) [★6.8k] (open-source-directories): Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no...
+- [opensky](https://github.com/saadkamal/opensky) [★6.8k] (open-source-directories): The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - [freeboard](https://github.com/Freeboard/freeboard) [★6.5k] (open-source-directories): A damn-sexy, open source real-time dashboard builder for IOT and other web mashups. A free open-source alternative to Geckoboard.
-- [opensky](https://github.com/saadkamal/opensky) [★5.9k] (open-source-directories): The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
-- [Cheating Daddy](https://github.com/sohzm/cheating-daddy) [★5.7k] (open-source-directories): Cheating Daddy: free, open-source alternative to Cluely, Final Round AI, Interview Coder, Parakeet AI and LockedIn AI. Real-time AI answers for live interviews, meetings and calls. Hidden from screen sharing. Runs...
+- [Cheating Daddy](https://github.com/sohzm/cheating-daddy) [★5.8k] (open-source-directories): Cheating Daddy: free, open-source alternative to Cluely, Final Round AI, Interview Coder, Parakeet AI and LockedIn AI. Real-time AI answers for live interviews, meetings and calls. Hidden from screen sharing. Runs...
 - [useSend](https://github.com/usesend/useSend) [★4.9k] (open-source-directories): Open source alternative to Resend, Sendgrid, Postmark etc.
 - [Graphic Walker](https://github.com/Kanaries/graphic-walker) [★3.5k] (open-source-directories): An open source alternative to Tableau. Embeddable visual analytic
 - [opengist](https://github.com/thomiceli/opengist) [★3.4k] (open-source-directories): Self-hosted pastebin powered by Git, open-source alternative to Github Gist.
 - [Open Computer Use](https://github.com/iFurySt/open-computer-use) [★3.3k] (open-source-directories): Open Computer Use – Open-Source Alternative to Codex Computer Use
-- [spliit](https://github.com/spliit-app/spliit) [★3.1k] (open-source-directories): Free and Open Source Alternative to Splitwise. Share expenses with your friends and family.
+- [spliit](https://github.com/spliit-app/spliit) [★3.2k] (open-source-directories): Free and Open Source Alternative to Splitwise. Share expenses with your friends and family.
 - [OpenAsar](https://github.com/GooseMod/OpenAsar) [★3k] (open-source-directories): Open-source alternative of Discord desktop's app.asar
-- [doop](https://github.com/doop-design/doop) [★2.8k] (open-source-directories): The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.
+- [doop](https://github.com/doop-design/doop) [★2.9k] (open-source-directories): The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.
 - [Open Web Analytics](https://github.com/Open-Web-Analytics/Open-Web-Analytics) [★2.7k] (open-source-directories): Official repository for Open Web Analytics which is an open source alternative to commercial tools such as Google Analytics. Stay in control of the data you collect about the use of your website or app. Please...
 - [kandan](https://github.com/DamageLabs/kandan) [★2.7k] (open-source-directories): Kandan is an Open Source Alternative to HipChat
 - [laudspeaker](https://github.com/laudspeaker/laudspeaker) [★2.6k] (open-source-directories): Laudspeaker is an Open Source Customer Engagement and Product Onboarding Platform. Open Source alternative to Braze / One Signal / Customer Io / Appcues / Pendo . Use Laudspeaker to design product onboarding flows...
