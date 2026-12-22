@@ -1,0 +1,13 @@
+{
+  "name": "Tool Index",
+  "url": "https://toolindex.net",
+  "description": "Curated directory of AI tools, SaaS and developer software, with free listings in exchange for a link back and paid listings.",
+  "category": "ai-tool-directories",
+  "tags": [
+    "ai-directory",
+    "saas",
+    "discovery"
+  ],
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
