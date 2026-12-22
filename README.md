@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-76-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-77-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-saas-directories?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-saas-directories)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/saas-directories/](https://buttercannfly.github.io/awesome/saas-directories/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **76** live-verified entries · **50** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **77** live-verified entries · **50** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -72,6 +72,7 @@ gh issue create --repo buttercannfly/awesome-saas-directories \
 
 ## 🆕 Recently Added
 
+- [SitePatent](https://sitepatent.com/) — Discovery platform for startups, tools and online products, organized by category and tech stack, with a launch calendar and alternatives pages. Free listing needs a badge and waits 30+ days; paid plans from $21. — `#directory` `#launch` `#startups` · `2026-12-22`
 - [CodeTrendy](https://codetrendy.com/) — Directory where builders list and discover new startups, dev tools and online products. Free listing with a badge and a 30+ day review, paid listings from $21. — `#directory` `#startups` `#saas` · `2026-12-21`
 
 ---
@@ -80,7 +81,7 @@ gh issue create --repo buttercannfly/awesome-saas-directories \
 
 | Category ID | Title | Entries |
 | --- | --- | ---: |
-| `launch-platforms` | Product Launch &amp; Upvote Platforms | 9 |
+| `launch-platforms` | Product Launch &amp; Upvote Platforms | 10 |
 | `ai-tool-directories` | AI Tool &amp; Agent Directories | 5 |
 | `open-source-directories` | Open-Source &amp; Alternative Directories | 54 |
 | `saas-review-platforms` | SaaS Review, G2-Style &amp; B2B Marketplaces | 2 |
@@ -92,7 +93,7 @@ gh issue create --repo buttercannfly/awesome-saas-directories \
 
 ## 📑 Contents
 
-- [Product Launch & Upvote Platforms](#product-launch-upvote-platforms) (9)
+- [Product Launch & Upvote Platforms](#product-launch-upvote-platforms) (10)
 - [AI Tool & Agent Directories](#ai-tool-agent-directories) (5)
 - [Open-Source & Alternative Directories](#open-source-alternative-directories) (54)
 - [SaaS Review, G2-Style & B2B Marketplaces](#saas-review-g2-style-b2b-marketplaces) (2)
@@ -115,6 +116,7 @@ gh issue create --repo buttercannfly/awesome-saas-directories \
 - [MicroLaunch](https://microlaunch.net/) — Indie maker launch platform focused on micro-SaaS products with extended monthly feedback cycles. — `#micro-saas` `#indie` `#launch`
 - [OpenLaunch](https://openlaunch.ai/) — Community-driven product launch directory designed for open-source tools and independent builders. — `#open-source` `#launch` `#indie`
 - [Product Hunt](https://www.producthunt.com/) — Major daily product discovery and launch platform where makers introduce new software, apps, and AI products. — `#launch` `#startups` `#community`
+- [SitePatent](https://sitepatent.com/) — Discovery platform for startups, tools and online products, organized by category and tech stack, with a launch calendar and alternatives pages. Free listing needs a badge and waits 30+ days; paid plans from $21. — `#directory` `#launch` `#startups`
 - [Twelve Tools](https://twelve.tools/) — Daily curated launch site highlighting new web tools, AI utilities, and indie maker releases. — `#launch` `#daily` `#indie`
 - [Uneed](https://www.uneed.best/) — Curated daily launch directory for web apps, AI products, and indie maker tools with queue scheduling. — `#launch` `#directory` `#indie`
 
@@ -230,4 +232,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **76** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **77** · Updated: 2026-12-22_
