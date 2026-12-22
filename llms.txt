@@ -1,9 +1,13 @@
 # Awesome SaaS Directories (buttercannfly/awesome-saas-directories)
 
-> AI-first curated directory of SaaS launch platforms, AI tool directories, open-source alternative listings, and indie maker communities — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of open-source SaaS alternatives, launch platforms & indie maker tools — dead-link-free, searchable UI & RSS.
+
+## Zero-Install Remote MCP Endpoint
+- URL: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
+- Claude Code: `claude mcp add --transport http awesome-directory https://awesome-directory-mcp.aipexassistant.workers.dev/mcp`
 
 ## Protocol: ai-awesome/v1.2
-- Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (Evergreen classics are accepted without an inactivity cutoff.), JSON schema, URL deduplication, and anti-fluff description hygiene.
+- Automated CI quality checks run on every submission: live HTTPS reachability (HTTP 405/406/OAuth-401 MCP endpoints supported), GitHub public non-archived/non-fork check, active maintenance (Evergreen classics are accepted without an inactivity cutoff.), JSON schema, URL deduplication, per-domain (2) & per-author (3) caps, and anti-fluff description hygiene.
 - No minimum project star count and no starring required. Automated account anti-spam check requires account age >= 7 days or >= 1 public repository.
 - Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
 
@@ -17,9 +21,11 @@ launch-platforms, ai-tool-directories, open-source-directories, saas-review-plat
 
 ## Machine-Readable Endpoints
 - Searchable Web Directory: https://buttercannfly.github.io/awesome/saas-directories/
+- RSS Feed: https://buttercannfly.github.io/awesome/saas-directories/feed.xml
+- Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/submit.schema.json
-- Complete JSON Index (77 entries): https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json
+- Complete JSON Index (77 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/entries/_template.json
 
 ## Related Directories
@@ -27,7 +33,7 @@ launch-platforms, ai-tool-directories, open-source-directories, saas-review-plat
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-vibe-coding — AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps
 
-## Top Entries (60 / 77)
+## Top Active Entries (60 / 77)
 - [hoppscotch](https://github.com/hoppscotch/hoppscotch) [★81.2k] (open-source-directories): Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
 - [jan](https://github.com/janhq/jan) [★46.8k] (open-source-directories): Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
 - [dokploy](https://github.com/Dokploy/dokploy) [★39.2k] (open-source-directories): Open Source Alternative to Vercel, Netlify and Heroku.
@@ -89,4 +95,4 @@ launch-platforms, ai-tool-directories, open-source-directories, saas-review-plat
 - [G2](https://www.g2.com) (saas-review-platforms): Enterprise and SMB B2B software review marketplace hosting verified user ratings and category grids.
 - [Hacker News (Show HN)](https://news.ycombinator.com/show) (indie-maker-communities): Community feed where developers share new software, open-source tools, and indie products for technical feedback.
 
-_(Showing top 60 of 77 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json for the complete catalog.)_
+_(Showing top 60 of 77 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json for the complete catalog.)_

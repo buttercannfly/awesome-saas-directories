@@ -5,6 +5,35 @@
   "title": "Awesome SaaS Directories",
   "emoji": "📣",
   "tagline": "AI-first curated directory of SaaS launch platforms, AI tool directories, open-source alternative listings, and indie maker communities — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
+  "consumer_tagline": "Live-verified directory of open-source SaaS alternatives, launch platforms & indie maker tools — dead-link-free, searchable UI & RSS.",
+  "flagship": false,
+  "starter_picks": [
+    {
+      "slug": "hoppscotch",
+      "why": "Fast open-source API development suite (Postman alternative)"
+    },
+    {
+      "slug": "dokploy",
+      "why": "Self-hostable open-source PaaS alternative to Vercel, Netlify & Heroku"
+    },
+    {
+      "slug": "typesense",
+      "why": "Typo-tolerant open-source search engine (Algolia alternative)"
+    },
+    {
+      "slug": "jan",
+      "why": "100% offline open-source desktop ChatGPT alternative"
+    },
+    {
+      "slug": "docmost",
+      "why": "Collaborative open-source wiki & docs platform (Notion/Confluence alt)"
+    },
+    {
+      "slug": "meetily",
+      "why": "Privacy-first local AI meeting note-taker for macOS, Windows & Linux"
+    }
+  ],
+  "remote_mcp_url": "https://awesome-directory-mcp.aipexassistant.workers.dev/mcp",
   "description": "AI-first curated directory of SaaS launch platforms, AI tool directories, open-source alternative listings, and indie maker communities — AI agents are first-class citizens with automated CI quality checks & ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites",
   "max_inactive_days": null,

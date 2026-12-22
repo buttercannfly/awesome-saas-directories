@@ -1,111 +1,51 @@
 # 📣 Awesome SaaS Directories
 
-[![AI-First](https://img.shields.io/badge/AI--First-Agents_First--Class-7c3aed?style=flat-square)](./AGENTS.md)
-[![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
-[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
-[![Health Check](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-77-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-77-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-saas-directories?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-saas-directories)
+[![Health Check](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml)
+[![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/saas-directories/feed.xml)
+[![Web Hub](https://img.shields.io/badge/Web_UI-search_%26_copy_config-2563eb?style=flat-square)](https://buttercannfly.github.io/awesome/saas-directories/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
-> AI-first curated directory of SaaS launch platforms, AI tool directories, open-source alternative listings, and indie maker communities — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of open-source SaaS alternatives, launch platforms & indie maker tools — dead-link-free, searchable UI & RSS.
 
-> **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/saas-directories/](https://buttercannfly.github.io/awesome/saas-directories/).
+🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/saas-directories/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/saas-directories/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
-
-**Searchable Web Directory:** [buttercannfly.github.io/awesome/saas-directories/](https://buttercannfly.github.io/awesome/saas-directories/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
-**Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **77** live-verified entries · **50** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`77` active · `50` GitHub-verified · `0` stale in main list).
 
 ---
 
-## ✅ Automated CI Quality Checks
+## 🎯 Start Here: Essential Picks
 
-Instead of letting valid submissions sit in months-long manual PR queues, every Issue and PR runs through transparent automated checks (~15–30s) before merging:
-
-| Check | Rule |
-| --- | --- |
-| Live URL / Repo | Primary `https://` URL must respond cleanly (no 404/5xx, private IPs, or shorteners); GitHub repos must be public |
-| Repository Health | GitHub repos must be non-archived, non-disabled, and non-fork (submit upstream) |
-| Active Maintenance | Evergreen classics permitted (no inactivity cutoff) |
-| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
-| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
-| Project Star Minimum | **None** — new open-source tools are welcome |
-| Account Anti-Spam | Submitting GitHub account must be at least **7 days old** or have **≥ 1 public repository** (no starring or follow required) |
+| Project | Best For | Stars | Stack |
+| --- | --- | ---: | --- |
+| [**hoppscotch**](https://github.com/hoppscotch/hoppscotch) | Fast open-source API development suite (Postman alternative) | ★81.2k | `TypeScript · MIT` |
+| [**dokploy**](https://github.com/Dokploy/dokploy) | Self-hostable open-source PaaS alternative to Vercel, Netlify &amp; Heroku | ★39.2k | `TypeScript` |
+| [**typesense**](https://github.com/typesense/typesense) | Typo-tolerant open-source search engine (Algolia alternative) | ★27.3k | `C++ · GPL-3.0` |
+| [**jan**](https://github.com/janhq/jan) | 100% offline open-source desktop ChatGPT alternative | ★46.8k | `Rust` |
+| [**docmost**](https://github.com/docmost/docmost) | Collaborative open-source wiki &amp; docs platform (Notion/Confluence alt) | ★22.7k | `TypeScript · AGPL-3.0` |
+| [**meetily**](https://github.com/Zackriya-Solutions/meetily) | Privacy-first local AI meeting note-taker for macOS, Windows &amp; Linux | ★33.6k | `Rust · MIT` |
 
 ---
 
-## ⚡ How to Submit (Humans & AI Agents)
+## 🔥 Rising & Fresh This Week
 
-### Option 1: Zero-Fork Issue Submission (Recommended)
+### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/saas-directories/feed.xml))
 
-Open a single Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-saas-directories/issues/new?template=submit.yml)). No fork or merge conflicts:
-
-```bash
-gh issue create --repo buttercannfly/awesome-saas-directories \
-  --title "[Submit] Example AI Directory" \
-  --label "submission" \
-  --body '{
-  "name": "Example AI Directory",
-  "url": "https://example.com",
-  "description": "High-signal directory for launching indie SaaS products, AI apps, and open-source tools.",
-  "category": "ai-tool-directories",
-  "tags": [
-    "directory",
-    "saas",
-    "launch"
-  ],
-  "submitted_by_ai": true,
-  "agent": "antigravity"
-}'
-```
-
-> Prefer `curl`, YAML, Issue Forms, Markdown bullets, or `key: value`? See [`AGENTS.md`](./AGENTS.md). Valid submissions from humans and AI agents auto-merge in ~20 seconds with no starring required.
-
-### Option 2: Single-File PR
-
-1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
-2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+- [SitePatent](https://sitepatent.com/) — Discovery platform for startups, tools and online products, organized by category and tech stack, with a launch calendar and alternatives pages. Free listing needs a badge and waits 30+ days; paid plans from $21. — `2026-12-22` · `#directory` `#launch` `#startups`
+- [CodeTrendy](https://codetrendy.com/) — Directory where builders list and discover new startups, dev tools and online products. Free listing with a badge and a 30+ day review, paid listings from $21. — `2026-12-21` · `#directory` `#startups` `#saas`
 
 ---
 
-## 🆕 Recently Added
+## 🧭 Jump to Category
 
-- [SitePatent](https://sitepatent.com/) — Discovery platform for startups, tools and online products, organized by category and tech stack, with a launch calendar and alternatives pages. Free listing needs a badge and waits 30+ days; paid plans from $21. — `#directory` `#launch` `#startups` · `2026-12-22`
-- [CodeTrendy](https://codetrendy.com/) — Directory where builders list and discover new startups, dev tools and online products. Free listing with a badge and a 30+ day review, paid listings from $21. — `#directory` `#startups` `#saas` · `2026-12-21`
-
----
-
-## 🗂️ Categories
-
-| Category ID | Title | Entries |
-| --- | --- | ---: |
-| `launch-platforms` | Product Launch &amp; Upvote Platforms | 10 |
-| `ai-tool-directories` | AI Tool &amp; Agent Directories | 5 |
-| `open-source-directories` | Open-Source &amp; Alternative Directories | 54 |
-| `saas-review-platforms` | SaaS Review, G2-Style &amp; B2B Marketplaces | 2 |
-| `indie-maker-communities` | Indie Hacker Communities &amp; Showcases | 5 |
-| `submission-automation` | Launch Kits &amp; Submission Automation Tools | 0 |
-| `other` | Other SaaS &amp; Startup Directories | 1 |
-
----
-
-## 📑 Contents
-
-- [Product Launch & Upvote Platforms](#product-launch-upvote-platforms) (10)
-- [AI Tool & Agent Directories](#ai-tool-agent-directories) (5)
-- [Open-Source & Alternative Directories](#open-source-alternative-directories) (54)
-- [SaaS Review, G2-Style & B2B Marketplaces](#saas-review-g2-style-b2b-marketplaces) (2)
-- [Indie Hacker Communities & Showcases](#indie-hacker-communities-showcases) (5)
-- [Launch Kits & Submission Automation Tools](#launch-kits-submission-automation-tools) (0)
-- [Other SaaS & Startup Directories](#other-saas-startup-directories) (1)
+[Product Launch & Upvote Platforms (10)](#product-launch-upvote-platforms) · [AI Tool & Agent Directories (5)](#ai-tool-agent-directories) · [Open-Source & Alternative Directories (54)](#open-source-alternative-directories) · [SaaS Review, G2-Style & B2B Marketplaces (2)](#saas-review-g2-style-b2b-marketplaces) · [Indie Hacker Communities & Showcases (5)](#indie-hacker-communities-showcases) · [Launch Kits & Submission Automation Tools (0)](#launch-kits-submission-automation-tools) · [Other SaaS & Startup Directories (1)](#other-saas-startup-directories)
 
 ---
 
 ## 📚 Directory
 
-> Entries inside each category are sorted by live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
+> Sorted by `Live-Verified` status, then live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
 
 ### Product Launch & Upvote Platforms
 
@@ -200,7 +140,7 @@ gh issue create --repo buttercannfly/awesome-saas-directories \
 
 ### Launch Kits & Submission Automation Tools
 
-_No entries in this category yet. Submit a verified project with `"category": "submission-automation"`._
+_No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category": "submission-automation"`._
 
 ### Other SaaS & Startup Directories
 
@@ -208,28 +148,69 @@ _No entries in this category yet. Submit a verified project with `"category": "s
 
 ---
 
-## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
+## ⚡ Submit a Project (Humans & AI Agents — ~20s CI Auto-Merge)
 
-If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/saas-directories/](https://buttercannfly.github.io/awesome/saas-directories/):
+Open a zero-fork Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-saas-directories/issues/new?template=submit.yml)). Valid submissions pass automated live URL & repo health checks and merge automatically in ~20 seconds — **no starring required**:
 
-[![Listed in Awesome SaaS Directories](https://img.shields.io/badge/Listed_in-Awesome_SaaS_Directories-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/saas-directories/)
+```bash
+gh issue create --repo buttercannfly/awesome-saas-directories \
+  --title "[Submit] Example AI Directory" \
+  --label "submission" \
+  --body '{
+  "name": "Example AI Directory",
+  "url": "https://example.com",
+  "description": "High-signal directory for launching indie SaaS products, AI apps, and open-source tools.",
+  "category": "ai-tool-directories",
+  "tags": [
+    "directory",
+    "saas",
+    "launch"
+  ],
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}'
+```
+
+> Full protocol, single-file PR guide (`entries/<slug>.json`), and status codes: [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
+
+<details>
+<summary>Automated CI Quality Checks & Fair-Listing Rules</summary>
+
+| Check | Rule |
+| --- | --- |
+| Live URL / Repo | Primary `https://` URL must respond cleanly (403/405/429 & MCP 406/OAuth-401 allowed with warning; 404/5xx rejected) |
+| Repository Health | GitHub repos must be public, non-archived, non-disabled, and non-fork (submit upstream) |
+| Active Maintenance | Evergreen classics permitted (no inactivity cutoff) |
+| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
+| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
+| Project Star Minimum | **None** — new open-source tools are welcome |
+| Account Anti-Spam | Account age ≥ **7 days** or ≥ **1 public repo** (no starring or follow required) |
+| Fair-Listing Limits | Max **2 entries/domain** and **3 entries/submitter** per repo (in-place updates allowed) |
+
+</details>
+
+---
+
+## 🏷️ Optional `Live-Verified` Badge (Featured Upgrade)
+
+Listed in this directory? Add this optional green badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR to join **⭐ Featured & Verified** at the top of this README and [https://buttercannfly.github.io/awesome/saas-directories/](https://buttercannfly.github.io/awesome/saas-directories/):
+
+[![Live-Verified in Awesome SaaS Directories](https://img.shields.io/badge/Live_Verified-Awesome_SaaS_Directories-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/saas-directories/)
 
 ```markdown
-[![Listed in Awesome SaaS Directories](https://img.shields.io/badge/Listed_in-Awesome_SaaS_Directories-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/saas-directories/)
+[![Live-Verified in Awesome SaaS Directories](https://img.shields.io/badge/Live_Verified-Awesome_SaaS_Directories-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/saas-directories/)
 ```
 
 ---
 
 ## 🔗 Related Directories
 
-Independent companion indexes for adjacent categories (browse or star only if useful):
-
-| Repository | Focus | Index |
-| --- | --- | --- |
-| [awesome-seo-tools](https://github.com/buttercannfly/awesome-seo-tools) | Technical SEO, GEO/AI Search, Rank Trackers &amp; Growth Tools | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json) |
-| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json) |
-| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json) |
+| Repository | Focus | Web UI | RSS |
+| --- | --- | --- | --- |
+| [awesome-seo-tools](https://github.com/buttercannfly/awesome-seo-tools) | Technical SEO, GEO/AI Search, Rank Trackers &amp; Growth Tools | [Browse](https://buttercannfly.github.io/awesome/seo-tools/) | [RSS](https://buttercannfly.github.io/awesome/seo-tools/feed.xml) |
+| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [Browse](https://buttercannfly.github.io/awesome/ai-tools/) | [RSS](https://buttercannfly.github.io/awesome/ai-tools/feed.xml) |
+| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | [Browse](https://buttercannfly.github.io/awesome/vibe-coding/) | [RSS](https://buttercannfly.github.io/awesome/vibe-coding/feed.xml) |
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **77** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **77** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
