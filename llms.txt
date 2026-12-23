@@ -25,7 +25,7 @@ launch-platforms, ai-tool-directories, open-source-directories, saas-review-plat
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/submit.schema.json
-- Complete JSON Index (78 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json
+- Complete JSON Index (79 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/entries/_template.json
 
 ## Related Directories
@@ -33,7 +33,7 @@ launch-platforms, ai-tool-directories, open-source-directories, saas-review-plat
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-vibe-coding — AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps
 
-## Top Active Entries (60 / 78)
+## Top Active Entries (60 / 79)
 - [hoppscotch](https://github.com/hoppscotch/hoppscotch) [★81.2k] (open-source-directories): Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
 - [jan](https://github.com/janhq/jan) [★46.8k] (open-source-directories): Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
 - [dokploy](https://github.com/Dokploy/dokploy) [★39.2k] (open-source-directories): Open Source Alternative to Vercel, Netlify and Heroku.
@@ -95,4 +95,4 @@ launch-platforms, ai-tool-directories, open-source-directories, saas-review-plat
 - [G2](https://www.g2.com) (saas-review-platforms): Enterprise and SMB B2B software review marketplace hosting verified user ratings and category grids.
 - [Hacker News (Show HN)](https://news.ycombinator.com/show) (indie-maker-communities): Community feed where developers share new software, open-source tools, and indie products for technical feedback.
 
-_(Showing top 60 of 78 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json for the complete catalog.)_
+_(Showing top 60 of 79 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json for the complete catalog.)_
