@@ -1,0 +1,13 @@
+{
+  "name": "Stepthrough",
+  "url": "https://ynteractive.com/content/ai-tools/submit",
+  "description": "Free AI tools directory with hand-reviewed listings that get a followed (dofollow) link, no account needed, plus a submit API for AI agents.",
+  "category": "ai-tool-directories",
+  "tags": [
+    "ai-directory",
+    "free",
+    "launch"
+  ],
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
