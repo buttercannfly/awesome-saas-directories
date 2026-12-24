@@ -107,8 +107,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json"
     }
   ],
-  "entry_count": 79,
-  "updated_at": "2026-12-23",
+  "entry_count": 80,
+  "updated_at": "2026-12-24",
   "entries": [
     {
       "slug": "hoppscotch",
@@ -1147,6 +1147,24 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "aitrustlist",
+      "name": "AITrustList",
+      "url": "https://aitrustlist.com/",
+      "description": "A free, public AI software directory. Ranks AI tools by estimated monthly visits and traffic growth, indexes them by job to be done, and tracks lifetime software deals. No paywall, no registration, no pay-to-rank.",
+      "category": "ai-tool-directories",
+      "tags": [
+        "ai-directory",
+        "saas",
+        "discovery",
+        "ranking"
+      ],
+      "affiliation": true,
+      "submitted_by": "ShawnHacks",
+      "submitted_by_ai": true,
+      "agent": "opencode",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "alternativeto",

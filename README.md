@@ -1,6 +1,6 @@
 # 📣 Awesome SaaS Directories
 
-[![Entries](https://img.shields.io/badge/verified_entries-79-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-80-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-saas-directories?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-saas-directories)
 [![Health Check](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/saas-directories/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/saas-directories/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/saas-directories/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`79` active · `50` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`80` active · `50` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,6 +32,7 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/saas-directories/feed.xml))
 
+- [AITrustList](https://aitrustlist.com/) — A free, public AI software directory. Ranks AI tools by estimated monthly visits and traffic growth, indexes them by job to be done, and tracks lifetime software deals. No paywall, no registration, no pay-to-rank. — `2026-12-24` · `#ai-directory` `#saas` `#discovery`
 - [Stepthrough](https://ynteractive.com/content/ai-tools/submit) — Free AI tools directory with hand-reviewed listings that get a followed (dofollow) link, no account needed, plus a submit API for AI agents. — `2026-12-23` · `#ai-directory` `#free` `#launch`
 - [SitePatent](https://sitepatent.com/) — Discovery platform for startups, tools and online products, organized by category and tech stack, with a launch calendar and alternatives pages. Free listing needs a badge and waits 30+ days; paid plans from $21. — `2026-12-22` · `#directory` `#launch` `#startups`
 - [Tool Index](https://toolindex.net/) — Curated directory of AI tools, SaaS and developer software, with free listings in exchange for a link back and paid listings. — `2026-12-22` · `#ai-directory` `#saas` `#discovery`
@@ -41,7 +42,7 @@
 
 ## 🧭 Jump to Category
 
-[Product Launch & Upvote Platforms (10)](#product-launch-upvote-platforms) · [AI Tool & Agent Directories (7)](#ai-tool-agent-directories) · [Open-Source & Alternative Directories (54)](#open-source-alternative-directories) · [SaaS Review, G2-Style & B2B Marketplaces (2)](#saas-review-g2-style-b2b-marketplaces) · [Indie Hacker Communities & Showcases (5)](#indie-hacker-communities-showcases) · [Launch Kits & Submission Automation Tools (0)](#launch-kits-submission-automation-tools) · [Other SaaS & Startup Directories (1)](#other-saas-startup-directories)
+[Product Launch & Upvote Platforms (10)](#product-launch-upvote-platforms) · [AI Tool & Agent Directories (8)](#ai-tool-agent-directories) · [Open-Source & Alternative Directories (54)](#open-source-alternative-directories) · [SaaS Review, G2-Style & B2B Marketplaces (2)](#saas-review-g2-style-b2b-marketplaces) · [Indie Hacker Communities & Showcases (5)](#indie-hacker-communities-showcases) · [Launch Kits & Submission Automation Tools (0)](#launch-kits-submission-automation-tools) · [Other SaaS & Startup Directories (1)](#other-saas-startup-directories)
 
 ---
 
@@ -64,6 +65,7 @@
 
 ### AI Tool & Agent Directories
 
+- [AITrustList](https://aitrustlist.com/) — A free, public AI software directory. Ranks AI tools by estimated monthly visits and traffic growth, indexes them by job to be done, and tracks lifetime software deals. No paywall, no registration, no pay-to-rank. — `#ai-directory` `#saas` `#discovery`
 - [Futurepedia](https://www.futurepedia.io/) — Large searchable AI software directory organizing tools by category, pricing model, and workflow task. — `#ai-directory` `#tools` `#discovery`
 - [FutureTools](https://www.futuretools.io/) — Curated AI tool directory filtered by capability, pricing, and practical productivity workflows. — `#ai-directory` `#curated` `#tools`
 - [StartupStash](https://startupstash.com/) — Categorized directory of tools and resources built for startups, founders, and early-stage product teams. — `#startups` `#resources` `#directory`
@@ -217,4 +219,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **79** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **80** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_

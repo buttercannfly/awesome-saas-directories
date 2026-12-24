@@ -1,0 +1,17 @@
+{
+  "name": "AITrustList",
+  "url": "https://aitrustlist.com/",
+  "description": "A free, public AI software directory. Ranks AI tools by estimated monthly visits and traffic growth, indexes them by job to be done, and tracks lifetime software deals. No paywall, no registration, no pay-to-rank.",
+  "category": "ai-tool-directories",
+  "tags": [
+    "ai-directory",
+    "saas",
+    "discovery",
+    "ranking"
+  ],
+  "affiliation": true,
+  "submitted_by": "ShawnHacks",
+  "submitted_by_ai": true,
+  "agent": "opencode",
+  "added_at": "2026-12-24"
+}
