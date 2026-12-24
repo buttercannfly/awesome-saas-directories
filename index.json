@@ -107,7 +107,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json"
     }
   ],
-  "entry_count": 80,
+  "entry_count": 81,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -1147,6 +1147,24 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "aihuntlist",
+      "name": "AIHuntList",
+      "url": "https://aihuntlist.com/",
+      "description": "AIHuntList is a free AI product discovery platform. Browse AI tools by category, tag and use case, with listings reviewed by editors for accuracy, category fit and pricing.",
+      "category": "ai-tool-directories",
+      "tags": [
+        "ai-directory",
+        "discovery",
+        "tools",
+        "curated"
+      ],
+      "affiliation": true,
+      "submitted_by": "ShawnHacks",
+      "submitted_by_ai": true,
+      "agent": "opencode",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "aitrustlist",
