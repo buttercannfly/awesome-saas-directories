@@ -107,7 +107,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json"
     }
   ],
-  "entry_count": 82,
+  "entry_count": 83,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -1147,6 +1147,23 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "ai-agency-search",
+      "name": "AI Agency Search",
+      "url": "https://aiagencysearch.com",
+      "description": "Directory of AI agencies searchable by service and city. Agencies add a free listing themselves at /submit, and paid listing upgrades are optional.",
+      "category": "other",
+      "tags": [
+        "directory",
+        "ai-agencies",
+        "free-listing"
+      ],
+      "affiliation": true,
+      "submitted_by": "seanaherndrexel",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "aihuntlist",
