@@ -1,6 +1,6 @@
 # 📣 Awesome SaaS Directories
 
-[![Entries](https://img.shields.io/badge/verified_entries-84-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-85-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-saas-directories?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-saas-directories)
 [![Health Check](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-saas-directories/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/saas-directories/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/saas-directories/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/saas-directories/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`84` active · `50` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`85` active · `50` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/saas-directories/feed.xml))
 
+- [Is It Worth Buying](https://isitworthbuying.org/) — Independent consumer audit directory reviewing 20+ viral D2C home, sleep, and travel products with a 3-year True Cost Calculator and Worth-It Selector. — `2026-12-26` · `#reviews` `#consumer-audits` `#calculator`
 - [ListYour.app](https://listyour.app/directories) — Verified-revenue leaderboard, acquisition marketplace, and launch directory for indie apps (iOS, Android, macOS, Web, Desktop). Free listing tier available. — `2026-12-26` · `#directory` `#indie` `#launch`
 - [AI Agency Search](https://aiagencysearch.com/) — Directory of AI agencies searchable by service and city. Agencies add a free listing themselves at /submit, and paid listing upgrades are optional. — `2026-12-25` · `#directory` `#ai-agencies` `#free-listing`
 - [TiorAI](https://tiorai.com/) — English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary. Submissions need an account and are reviewed by editors. — `2026-12-25` · `#ai-directory` `#tools` `#discovery`
 - [AIHuntList](https://aihuntlist.com/) — AIHuntList is a free AI product discovery platform. Browse AI tools by category, tag and use case, with listings reviewed by editors for accuracy, category fit and pricing. — `2026-12-24` · `#ai-directory` `#discovery` `#tools`
 - [AITrustList](https://aitrustlist.com/) — A free, public AI software directory. Ranks AI tools by estimated monthly visits and traffic growth, indexes them by job to be done, and tracks lifetime software deals. No paywall, no registration, no pay-to-rank. — `2026-12-24` · `#ai-directory` `#saas` `#discovery`
-- [Stepthrough](https://ynteractive.com/content/ai-tools/submit) — Free AI tools directory with hand-reviewed listings that get a followed (dofollow) link, no account needed, plus a submit API for AI agents. — `2026-12-23` · `#ai-directory` `#free` `#launch`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Product Launch & Upvote Platforms (11)](#product-launch-upvote-platforms) · [AI Tool & Agent Directories (10)](#ai-tool-agent-directories) · [Open-Source & Alternative Directories (54)](#open-source-alternative-directories) · [SaaS Review, G2-Style & B2B Marketplaces (2)](#saas-review-g2-style-b2b-marketplaces) · [Indie Hacker Communities & Showcases (5)](#indie-hacker-communities-showcases) · [Launch Kits & Submission Automation Tools (0)](#launch-kits-submission-automation-tools) · [Other SaaS & Startup Directories (2)](#other-saas-startup-directories)
+[Product Launch & Upvote Platforms (11)](#product-launch-upvote-platforms) · [AI Tool & Agent Directories (10)](#ai-tool-agent-directories) · [Open-Source & Alternative Directories (54)](#open-source-alternative-directories) · [SaaS Review, G2-Style & B2B Marketplaces (3)](#saas-review-g2-style-b2b-marketplaces) · [Indie Hacker Communities & Showcases (5)](#indie-hacker-communities-showcases) · [Launch Kits & Submission Automation Tools (0)](#launch-kits-submission-automation-tools) · [Other SaaS & Startup Directories (2)](#other-saas-startup-directories)
 
 ---
 
@@ -139,6 +139,7 @@
 
 - [Capterra](https://www.capterra.com/) — B2B software discovery and comparison directory covering SaaS categories with buyer reviews. — `#reviews` `#comparison` `#b2b`
 - [G2](https://www.g2.com/) — Enterprise and SMB B2B software review marketplace hosting verified user ratings and category grids. — `#reviews` `#b2b` `#marketplace`
+- [Is It Worth Buying](https://isitworthbuying.org/) — Independent consumer audit directory reviewing 20+ viral D2C home, sleep, and travel products with a 3-year True Cost Calculator and Worth-It Selector. — `#reviews` `#consumer-audits` `#calculator`
 
 ### Indie Hacker Communities & Showcases
 
@@ -224,4 +225,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **84** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **85** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
