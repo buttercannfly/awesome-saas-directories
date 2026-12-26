@@ -107,8 +107,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json"
     }
   ],
-  "entry_count": 83,
-  "updated_at": "2026-12-25",
+  "entry_count": 84,
+  "updated_at": "2026-12-26",
   "entries": [
     {
       "slug": "hoppscotch",
@@ -1409,6 +1409,22 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "listyour-app",
+      "name": "ListYour.app",
+      "url": "https://listyour.app/directories",
+      "description": "Verified-revenue leaderboard, acquisition marketplace, and launch directory for indie apps (iOS, Android, macOS, Web, Desktop). Free listing tier available.",
+      "category": "launch-platforms",
+      "tags": [
+        "directory",
+        "indie",
+        "launch"
+      ],
+      "affiliation": true,
+      "submitted_by": "ayushman979",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-26"
     },
     {
       "slug": "microlaunch",
